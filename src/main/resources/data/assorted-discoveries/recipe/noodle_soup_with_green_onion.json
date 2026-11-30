@@ -4,7 +4,7 @@
   "ingredients": [
     "minecraft:bowl",
     "assorted-discoveries:noodles",
-    "assorted-discoveries:green_onion"
+    "#c:crops/green_onion"
   ],
   "result": {
     "id": "assorted-discoveries:noodle_soup"

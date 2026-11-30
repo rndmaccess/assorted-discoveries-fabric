@@ -1,6 +1,14 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:green_onion"
+    "assorted-discoveries:green_onion",
+    {
+      "id": "#c:crops/scallion",
+      "required": false
+    },
+    {
+      "id": "#c:crops/spring_onion",
+      "required": false
+    }
   ]
 }

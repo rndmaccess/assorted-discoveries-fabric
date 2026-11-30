@@ -10,7 +10,7 @@
   "key": {
     "W": "minecraft:brown_wool",
     "B": "minecraft:black_wool",
-    "I": "minecraft:bone"
+    "I": "#c:bones"
   },
   "result": {
     "id": "assorted-discoveries:chestnut_wolf_plushie"

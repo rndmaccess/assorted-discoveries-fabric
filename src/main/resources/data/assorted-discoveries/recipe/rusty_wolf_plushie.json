@@ -11,7 +11,7 @@
     "W": "minecraft:white_wool",
     "R": "minecraft:brown_wool",
     "B": "minecraft:black_wool",
-    "I": "minecraft:bone"
+    "I": "#c:bones"
   },
   "result": {
     "id": "assorted-discoveries:rusty_wolf_plushie"

@@ -10,7 +10,7 @@
   "key": {
     "G": "minecraft:gray_wool",
     "B": "minecraft:black_wool",
-    "I": "minecraft:leather"
+    "I": "#c:leathers"
   },
   "result": {
     "id": "assorted-discoveries:gray_horse_plushie"

@@ -39,7 +39,7 @@ public class DispenserBlockMixin {
             ItemStack itemStack = blockEntity.getItem(slot);
             BlockSource source = new BlockSource(level, pos, state, blockEntity);
             EndBoneMealDispenserBehavior behavior = new EndBoneMealDispenserBehavior();
-            behavior.dispense(source, itemStack);
+            behavior.execute(source, itemStack);
         }
     }
 }

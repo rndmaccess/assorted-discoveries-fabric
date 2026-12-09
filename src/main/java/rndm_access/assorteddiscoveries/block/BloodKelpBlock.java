@@ -18,7 +18,6 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
-import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
@@ -117,8 +116,8 @@ public class BloodKelpBlock extends GrowingPlantHeadBlock implements LiquidBlock
     }
 
     @Override
-    public boolean canPlaceLiquid(@Nullable LivingEntity filler, BlockGetter blockGetter, BlockPos pos, BlockState state,
-                                  Fluid fluid) {
+    public boolean canPlaceLiquid(@Nullable LivingEntity user, BlockGetter level,
+                                  BlockPos pos, BlockState state, FluidState fluidState) {
         return false;
     }
 
@@ -136,6 +135,6 @@ public class BloodKelpBlock extends GrowingPlantHeadBlock implements LiquidBlock
 
     @Override
     public FluidState getFluidState(BlockState state) {
-        return Fluids.WATER.getSource(false);
+        return Fluids.WATER.getSource();
     }
 }

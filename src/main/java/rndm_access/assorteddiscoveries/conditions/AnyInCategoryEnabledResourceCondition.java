@@ -5,9 +5,9 @@ import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceCondition;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditionType;
-import net.minecraft.resources.RegistryOps;
-import org.jetbrains.annotations.Nullable;
+import net.minecraft.core.HolderGetter;
 import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 import rndm_access.assorteddiscoveries.AssortedDiscoveries;
 import rndm_access.assorteddiscoveries.config.ModConfig;
 import rndm_access.assorteddiscoveries.config.ModConfigCategory;
@@ -31,7 +31,7 @@ public record AnyInCategoryEnabledResourceCondition(String configKey) implements
     }
 
     @Override
-    public boolean test(@Nullable RegistryOps.@Nullable RegistryInfoLookup registryInfo) {
+    public boolean test(HolderGetter.@Nullable Provider registryInfo) {
         JsonConfig config = ModConfig.CONFIG_MANAGER.getConfig();
         ModConfigCategory category = config.getCategory(configKey);
         if (category == null) {

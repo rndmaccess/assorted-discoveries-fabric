@@ -4,7 +4,6 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
-import org.jspecify.annotations.NonNull;
 import rndm_access.assorteddiscoveries.AssortedDiscoveries;
 
 public class ModConfigErrorScreen extends Screen {
@@ -31,16 +30,16 @@ public class ModConfigErrorScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(@NonNull GuiGraphicsExtractor gui, int mouseX, int mouseY, float deltaTicks) {
-        super.extractBackground(gui, mouseX, mouseY, deltaTicks);
+    public void extractBackground(GuiGraphicsExtractor graphics) {
+        super.extractBackground(graphics);
         int centeredX = this.width / 2;
         int baseTextHeight = this.font.lineHeight - 10;
 
-        gui.centeredText(this.font, this.title, centeredX, 10 - baseTextHeight, DEFAULT_TEXT_COLOR);
-        gui.centeredText(this.font, DESC_LINE_ONE, centeredX, 50 - baseTextHeight, DEFAULT_TEXT_COLOR);
-        gui.centeredText(this.font, DESC_LINE_TWO, centeredX, 60 - baseTextHeight, DEFAULT_TEXT_COLOR);
-        gui.centeredText(this.font, DESC_LINE_THREE, centeredX, 70 - baseTextHeight, DEFAULT_TEXT_COLOR);
-        gui.centeredText(this.font, DESC_LINE_FOUR, centeredX, 80 - baseTextHeight, DEFAULT_TEXT_COLOR);
+        graphics.centeredText(this.font, this.title, centeredX, 10 - baseTextHeight, DEFAULT_TEXT_COLOR);
+        graphics.centeredText(this.font, DESC_LINE_ONE, centeredX, 50 - baseTextHeight, DEFAULT_TEXT_COLOR);
+        graphics.centeredText(this.font, DESC_LINE_TWO, centeredX, 60 - baseTextHeight, DEFAULT_TEXT_COLOR);
+        graphics.centeredText(this.font, DESC_LINE_THREE, centeredX, 70 - baseTextHeight, DEFAULT_TEXT_COLOR);
+        graphics.centeredText(this.font, DESC_LINE_FOUR, centeredX, 80 - baseTextHeight, DEFAULT_TEXT_COLOR);
     }
 
     @Override

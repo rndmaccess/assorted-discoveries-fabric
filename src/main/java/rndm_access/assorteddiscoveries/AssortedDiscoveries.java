@@ -43,6 +43,7 @@ import rndm_access.assorteddiscoveries.config.ConfigSyncManager;
 import rndm_access.assorteddiscoveries.config.ModConfig;
 import rndm_access.assorteddiscoveries.config.json.JsonConfig;
 import rndm_access.assorteddiscoveries.core.*;
+import rndm_access.assorteddiscoveries.dispenser_behaviors.EndBoneMealDispenserBehavior;
 
 import java.util.Optional;
 
@@ -64,6 +65,12 @@ public class AssortedDiscoveries implements ModInitializer {
         ModConfig.updateFromFile();
         AssortedDiscoveries.registerConfigEvents();
         ModResourceConditionTypes.register();
+
+        Registry.register(
+                BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE,
+                Identifier.fromNamespaceAndPath(MOD_ID, "end_bone_meal"),
+                EndBoneMealDispenserBehavior.CODEC
+        );
 
         // General Registries
         ModParticleTypes.register();

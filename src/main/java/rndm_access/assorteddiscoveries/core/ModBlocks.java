@@ -13,6 +13,8 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
@@ -164,30 +166,30 @@ public final class ModBlocks {
     public static final Block BLUEBERRY_BUSH = registerBlueberryBush();
     public static final Block GREEN_ONIONS = registerGreenOnions();
     public static final Block OAK_PLANTER_BOX
-            = registerPlanterBox(ModBlockIds.OAK_PLANTER_BOX_KEY, Blocks.OAK_PLANKS.defaultMapColor(), SoundType.WOOD);
+            = registerPlanterBox(ModBlockIds.OAK_PLANTER_BOX_KEY, Blocks.OAK_PLANKS.defaultMapColor(), BlockSoundSets.WOOD);
     public static final Block SPRUCE_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.SPRUCE_PLANTER_BOX_KEY, Blocks.SPRUCE_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block BIRCH_PLANTER_BOX
-            = registerPlanterBox(ModBlockIds.BIRCH_PLANTER_BOX_KEY, Blocks.BIRCH_PLANKS.defaultMapColor(), SoundType.WOOD);
+            = registerPlanterBox(ModBlockIds.BIRCH_PLANTER_BOX_KEY, Blocks.BIRCH_PLANKS.defaultMapColor(), BlockSoundSets.WOOD);
     public static final Block JUNGLE_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.JUNGLE_PLANTER_BOX_KEY, Blocks.JUNGLE_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block ACACIA_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.ACACIA_PLANTER_BOX_KEY, Blocks.ACACIA_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block DARK_OAK_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.DARK_OAK_PLANTER_BOX_KEY, Blocks.DARK_OAK_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block MANGROVE_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.MANGROVE_PLANTER_BOX_KEY, Blocks.MANGROVE_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block CHERRY_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.CHERRY_PLANTER_BOX_KEY, Blocks.CHERRY_PLANKS.defaultMapColor(),
-            SoundType.CHERRY_WOOD);
+            BlockSoundSets.CHERRY_WOOD);
     public static final Block PALE_OAK_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.PALE_OAK_PLANTER_BOX_KEY, Blocks.PALE_OAK_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block CRIMSON_PLANTER_BOX
             = registerNetherPlanterBox(ModBlockIds.CRIMSON_PLANTER_BOX_KEY, Blocks.CRIMSON_PLANKS.defaultMapColor());
     public static final Block WARPED_PLANTER_BOX
@@ -264,13 +266,13 @@ public final class ModBlocks {
             (props) -> new MushroomBlock(ModTreeFeatures.HUGE_PURPLE_MUSHROOM, props),
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE)
                     .pushReaction(PushReaction.POPPED).noCollision().randomTicks().instabreak()
-                    .sound(SoundType.GRASS).postProcess(ModBlocks::postProcessSelf),
+                    .sound(BlockSoundSets.GRASS).postProcess(ModBlocks::postProcessSelf),
             new Item.Properties().compostable(ContextIntProviders.COMPOSTABLE_MEDIUM));
     public static final Block PURPLE_MUSHROOM_BLOCK
             = register(ModBlockIds.PURPLE_MUSHROOM_BLOCK_KEY, PurpleMushroomBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE)
                     .instrument(NoteBlockInstrument.BASS).strength(0.2F)
-                    .sound(SoundType.WOOD).ignitedByLava(),
+                    .sound(BlockSoundSets.WOOD).ignitedByLava(),
             new Item.Properties().compostable(ContextIntProviders.COMPOSTABLE_MEDIUM_HIGH));
     public static final Block WHITE_CAMPFIRE
             = registerDyedCampfire(ModBlockIds.WHITE_CAMPFIRE_KEY, ModParticleTypes.WHITE_EMBER);
@@ -424,7 +426,7 @@ public final class ModBlocks {
             new Item.Properties().compostable(ContextIntProviders.COMPOSTABLE_LOW));
     public static final Block CATTAIL = register(ModBlockIds.CATTAIL_KEY, CattailBlock::new,
             BlockBehaviour.Properties.of().instabreak().mapColor(MapColor.COLOR_BROWN).noCollision()
-                    .noOcclusion().sound(SoundType.WET_GRASS),
+                    .noOcclusion().sound(BlockSoundSets.WET_GRASS),
             new Item.Properties().compostable(ContextIntProviders.COMPOSTABLE_LOW_MEDIUM));
     public static final Block CHOCOLATE_CAKE = registerCake(ModBlockIds.CHOCOLATE_CAKE_KEY);
     public static final Block RED_VELVET_CAKE = registerCake(ModBlockIds.RED_VELVET_CAKE_KEY);
@@ -606,17 +608,17 @@ public final class ModBlocks {
     public static final Block BLOOD_KELP_LANTERN
             = registerPillar(ModBlockIds.BLOOD_KELP_LANTERN_KEY,
             BlockBehaviour.Properties.of().mapColor(MapColor.SAND).strength(0.3F)
-                    .sound(SoundType.FROGLIGHT).lightLevel((state) -> 15));
+                    .sound(BlockSoundSets.FROGLIGHT).lightLevel((state) -> 15));
     public static final Block BOG_BLOSSOM = register(ModBlockIds.BOG_BLOSSOM_KEY, BogBlossomBlock::new, BlockBehaviour.Properties.of()
-            .mapColor(MapColor.PLANT).instabreak().noCollision().sound(SoundType.SPORE_BLOSSOM)
+            .mapColor(MapColor.PLANT).instabreak().noCollision().sound(BlockSoundSets.SPORE_BLOSSOM)
             .pushReaction(PushReaction.POPPED).lightLevel((state) -> 5));
     public static final Block CINDERSNAP_BERRY_BUSH
             = registerWithoutItemBlock(ModBlockIds.CINDERSNAP_BERRY_BUSH_KEY, CindersnapBerryBushBlock::new, BlockBehaviour.Properties.of().mapColor(MapColor.CRIMSON_HYPHAE)
-            .randomTicks().noCollision().sound(SoundType.NETHER_SPROUTS).pushReaction(PushReaction.POPPED)
+            .randomTicks().noCollision().sound(BlockSoundSets.NETHER_SPROUTS).pushReaction(PushReaction.POPPED)
             .lightLevel((state) -> 8));
     public static final Block FROSTBITE_BERRY_BUSH
             = registerWithoutItemBlock(ModBlockIds.FROSTBITE_BERRY_BUSH_KEY, FrostbiteBerryBushBlock::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN)
-            .randomTicks().noCollision().sound(SoundType.NETHER_SPROUTS).pushReaction(PushReaction.POPPED)
+            .randomTicks().noCollision().sound(BlockSoundSets.NETHER_SPROUTS).pushReaction(PushReaction.POPPED)
             .lightLevel((state) -> 5));
     public static final Block POLISHED_DRIPSTONE
             = registerSimple(ModBlockIds.POLISHED_DRIPSTONE_KEY, makeDripstoneSettings());
@@ -647,7 +649,7 @@ public final class ModBlocks {
     public static final Block CALCITE_WALL
             = registerWall(ModBlockIds.CALCITE_WALL_KEY, makeCalciteSettings());
     public static final Block BAMBOO_PLANTER_BOX = registerPlanterBox(ModBlockIds.BAMBOO_PLANTER_BOX_KEY,
-            Blocks.BAMBOO_PLANKS.defaultMapColor(), SoundType.BAMBOO_WOOD);
+            Blocks.BAMBOO_PLANKS.defaultMapColor(), BlockSoundSets.BAMBOO_WOOD);
     public static final Block POTTED_CATTAIL
             = registerWithoutItemBlock(ModBlockIds.POTTED_CATTAIL_KEY, (props) -> new FlowerPotBlock(ModBlocks.CATTAIL, props),
             BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_RED_MUSHROOM));
@@ -675,7 +677,7 @@ public final class ModBlocks {
             BlockBehaviour.Properties.ofFullCopy(Blocks.ROOTED_DIRT));
     public static final Block WILD_GREEN_ONIONS = register(ModBlockIds.WILD_GREEN_ONIONS_KEY, WildGreenOnionsBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks()
-                    .instabreak().sound(SoundType.CROP).pushReaction(PushReaction.POPPED));
+                    .instabreak().sound(BlockSoundSets.CROP).pushReaction(PushReaction.POPPED));
     public static final Block CREAKING_PLUSHIE
             = register(ModBlockIds.CREAKING_PLUSHIE_KEY, CreakingPlushieBlock::new, makePlushieSettings());
     public static final Block QUARTZ_BRICK_STAIRS = registerStairs(ModBlockIds.QUARTZ_BRICK_STAIRS_KEY,
@@ -710,16 +712,16 @@ public final class ModBlocks {
             BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.white()).mapColor(MapColor.WOOL));
     public static final Block FROSTBITE_BERRY_CRATE = registerSimple(ModBlockIds.FROSTBITE_BERRY_CRATE_KEY,
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE)
-                    .instrument(NoteBlockInstrument.BASS).sound(SoundType.SHELF)
+                    .instrument(NoteBlockInstrument.BASS).sound(BlockSoundSets.SHELF)
                     .ignitedByLava().strength(2.0F, 3.0F)
                     .lightLevel((state) -> 5));
     public static final Block CINDERSNAP_BERRY_CRATE = registerSimple(ModBlockIds.CINDERSNAP_BERRY_CRATE_KEY,
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE)
-                    .instrument(NoteBlockInstrument.BASS).sound(SoundType.SHELF)
+                    .instrument(NoteBlockInstrument.BASS).sound(BlockSoundSets.SHELF)
                     .ignitedByLava().strength(2.0F, 3.0F)
                     .lightLevel((state) -> 8));
     public static final Block CARAMEL_BLOCK = registerSimple(ModBlockIds.CARAMEL_BLOCK,
-            BlockBehaviour.Properties.ofFullCopy(Blocks.HONEYCOMB_BLOCK).sound(SoundType.NETHER_GOLD_ORE));
+            BlockBehaviour.Properties.ofFullCopy(Blocks.HONEYCOMB_BLOCK).sound(BlockSoundSets.NETHER_GOLD_ORE));
     public static final Block BLOOD_KELP_SEED_CLUSTER_BAG = registerSimple(ModBlockIds.BLOOD_KELP_SEED_CLUSTER_BAG_KEY,
             BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.white())
                     .mapColor(MapColor.WOOL).lightLevel((state) -> 10));
@@ -735,7 +737,7 @@ public final class ModBlocks {
                     .lightLevel((state) -> 8));
     public static final Block POPLAR_PLANTER_BOX
             = registerPlanterBox(ModBlockIds.POPLAR_PLANTER_BOX_KEY, Blocks.POPLAR_PLANKS.defaultMapColor(),
-            SoundType.WOOD);
+            BlockSoundSets.WOOD);
     public static final Block POPLAR_ROPE_LADDER = registerRopeLadder(ModBlockIds.POPLAR_ROPE_LADDER_KEY);
     public static final Block POPLAR_WALL = registerUnstrippedWoodenWall(ModBlockIds.POPLAR_WALL_KEY,
             BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS));
@@ -840,7 +842,7 @@ public final class ModBlocks {
 
     private static Block registerCubePlushie(BlockItemId id) {
         BlockBehaviour.Properties settings = BlockBehaviour.Properties.of().ignitedByLava().mapColor(MapColor.NONE)
-                .strength(0.2F).sound(SoundType.WOOL).pushReaction(PushReaction.POPPED);
+                .strength(0.2F).sound(BlockSoundSets.WOOL).pushReaction(PushReaction.POPPED);
         return register(id, CubePlushieBlock::new, settings);
     }
 
@@ -888,15 +890,15 @@ public final class ModBlocks {
         return register(id, AllayPlushieBlock::new, makeGlowingPlushieSettings());
     }
 
-    private static Block registerPlanterBox(BlockItemId id, MapColor color, SoundType soundGroup) {
+    private static Block registerPlanterBox(BlockItemId id, MapColor color, ResourceKey<BlockSoundSet> blockSoundSet) {
         BlockBehaviour.Properties planterBoxSettings = BlockBehaviour.Properties.of().mapColor(color)
-                .strength(2.5F).sound(soundGroup).ignitedByLava();
+                .strength(2.5F).sound(blockSoundSet).ignitedByLava();
         return register(id, PlanterBoxBlock::new, planterBoxSettings);
     }
 
     private static Block registerNetherPlanterBox(BlockItemId id, MapColor color) {
         BlockBehaviour.Properties blockSettings = BlockBehaviour.Properties.of().mapColor(color)
-                .strength(2.5F).sound(SoundType.NETHER_WOOD);
+                .strength(2.5F).sound(BlockSoundSets.NETHER_WOOD);
         return register(id, PlanterBoxBlock::new, blockSettings);
     }
 
@@ -907,7 +909,7 @@ public final class ModBlocks {
 
     private static Block registerWallTorch(final ResourceKey<Block> id, Block standingTorch, SimpleParticleType particle) {
         BlockBehaviour.Properties wallTorchSettings = wallVariant(standingTorch).noCollision().instabreak()
-                .lightLevel((blockState) -> 14).sound(SoundType.WOOD).pushReaction(PushReaction.POPPED);
+                .lightLevel((blockState) -> 14).sound(BlockSoundSets.WOOD).pushReaction(PushReaction.POPPED);
         return registerWithoutItemBlock(id, (props) -> new WallTorchBlock(particle, props), wallTorchSettings);
     }
 
@@ -918,14 +920,14 @@ public final class ModBlocks {
 
     private static Block registerBlueberryBush() {
         BlockBehaviour.Properties settings = BlockBehaviour.Properties.of().mapColor(MapColor.GRASS)
-                .randomTicks().noCollision().sound(SoundType.SWEET_BERRY_BUSH)
+                .randomTicks().noCollision().sound(BlockSoundSets.SWEET_BERRY_BUSH)
                 .pushReaction(PushReaction.POPPED);
         return registerWithoutItemBlock(ModBlockIds.BLUEBERRY_BUSH_KEY, BlueberryBushBlock::new, settings);
     }
 
     private static Block registerGreenOnions() {
         BlockBehaviour.Properties settings = BlockBehaviour.Properties.of().mapColor(MapColor.PLANT)
-                .noCollision().randomTicks().instabreak().sound(SoundType.CROP)
+                .noCollision().randomTicks().instabreak().sound(BlockSoundSets.CROP)
                 .pushReaction(PushReaction.POPPED);
         return registerWithoutItemBlock(ModBlockIds.GREEN_ONIONS_KEY, GreenOnionsBlock::new, settings);
     }
@@ -933,7 +935,7 @@ public final class ModBlocks {
     private static Block registerIronLadder() {
         BlockBehaviour.Properties settings = BlockBehaviour.Properties.of()
                 .mapColor(MapColor.METAL).requiresCorrectToolForDrops().strength(5.0F)
-                .sound(SoundType.METAL).noOcclusion();
+                .sound(BlockSoundSets.METAL).noOcclusion();
         return register(ModBlockIds.IRON_LADDER_KEY, LadderBlock::new, settings);
     }
 
@@ -1010,38 +1012,38 @@ public final class ModBlocks {
 
     private static BlockBehaviour.Properties makeStoneTileSettings() {
         return BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
-                .sound(SoundType.DEEPSLATE_TILES);
+                .sound(BlockSoundSets.DEEPSLATE_TILES);
     }
 
     private static BlockBehaviour.Properties makeBlackstoneTileSettings() {
         return BlockBehaviour.Properties.ofFullCopy(Blocks.BLACKSTONE)
-                .sound(SoundType.DEEPSLATE_TILES);
+                .sound(BlockSoundSets.DEEPSLATE_TILES);
     }
 
     private static BlockBehaviour.Properties makeQuartzTileSettings() {
         return BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK)
-                .sound(SoundType.DEEPSLATE_TILES);
+                .sound(BlockSoundSets.DEEPSLATE_TILES);
     }
 
     private static BlockBehaviour.Properties makePlushieSettings() {
         return BlockBehaviour.Properties.of().ignitedByLava().mapColor(MapColor.NONE)
-                .strength(0.2F).sound(SoundType.WOOL);
+                .strength(0.2F).sound(BlockSoundSets.WOOL);
     }
 
     private static BlockBehaviour.Properties makeGlowingPlushieSettings() {
         return BlockBehaviour.Properties.of().ignitedByLava()
-                .mapColor(MapColor.NONE).strength(0.2F).sound(SoundType.WOOL)
+                .mapColor(MapColor.NONE).strength(0.2F).sound(BlockSoundSets.WOOL)
                 .lightLevel((state) -> 10);
     }
 
     private static BlockBehaviour.Properties makeSnowBrickSettings() {
         return BlockBehaviour.Properties.of().mapColor(MapColor.SNOW)
-                .strength(0.4F).sound(SoundType.SNOW);
+                .strength(0.4F).sound(BlockSoundSets.SNOW);
     }
 
     private static BlockBehaviour.Properties makePackedSnowSettings() {
         return BlockBehaviour.Properties.of().mapColor(MapColor.SNOW)
-                .strength(0.6F).sound(SoundType.SNOW);
+                .strength(0.6F).sound(BlockSoundSets.SNOW);
     }
 
     private static BlockBehaviour.Properties makeCalciteSettings() {
@@ -1054,7 +1056,7 @@ public final class ModBlocks {
 
     private static BlockBehaviour.Properties makeDripstoneTileSettings() {
         return BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BROWN)
-                .instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.DEEPSLATE_TILES)
+                .instrument(NoteBlockInstrument.BASEDRUM).sound(BlockSoundSets.DEEPSLATE_TILES)
                 .requiresCorrectToolForDrops().strength(1.5F, 1.0F);
     }
 

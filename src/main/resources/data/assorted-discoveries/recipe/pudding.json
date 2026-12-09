@@ -5,7 +5,7 @@
     "minecraft:bowl",
     "minecraft:milk_bucket",
     "minecraft:sugar",
-    "minecraft:egg"
+    "#minecraft:eggs"
   ],
   "result": {
     "id": "assorted-discoveries:pudding"

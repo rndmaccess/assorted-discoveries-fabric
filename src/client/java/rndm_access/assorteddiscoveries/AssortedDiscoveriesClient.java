@@ -10,18 +10,20 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.color.block.BlockTintSource;
 import net.minecraft.client.color.block.BlockTintSources;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.particle.FlameParticle;
 import net.minecraft.client.particle.LavaParticle;
 import net.minecraft.client.renderer.block.BlockAndTintGetter;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.WritableRegistry;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jspecify.annotations.NonNull;
-import rndm_access.assorteddiscoveries.block.SheepPlushieBlock;
 import rndm_access.assorteddiscoveries.block_entity.DyedCampfireRenderer;
 import rndm_access.assorteddiscoveries.config.BooleanEntriesS2CPayload;
 import rndm_access.assorteddiscoveries.config.ConfigSyncManager;
@@ -81,7 +83,11 @@ public class AssortedDiscoveriesClient implements ClientModInitializer {
     }
 
     private static void registerBlockEntityRenderers() {
-        BlockEntityRenderers.register(ModBlockEntityTypes.DYED_CAMPFIRE, DyedCampfireRenderer::new);
+        BlockEntityRenderers.register(
+                (WritableRegistry<BlockEntityRendererProvider<?, ?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
+                ModBlockEntityTypes.DYED_CAMPFIRE,
+                DyedCampfireRenderer::new
+        );
     }
 
     private static void registerBlockColors() {
@@ -90,12 +96,17 @@ public class AssortedDiscoveriesClient implements ClientModInitializer {
         BlockColorRegistry.register(List.of(new BlockTintSource() {
             @Override
             public int color(@NonNull BlockState state) {
-                return ((SheepPlushieBlock) state.getBlock()).getColor().getTextureDiffuseColor();
+
+                // TODO: Figure out what getTextureDiffuseColor was replaced by
+                // ((SheepPlushieBlock) state.getBlock()).getColor().getTextureDiffuseColor();
+                return 0;
             }
 
             @Override
             public int colorInWorld(@NonNull BlockState state, @NonNull BlockAndTintGetter level, @NonNull BlockPos pos) {
-                return ((SheepPlushieBlock) state.getBlock()).getColor().getTextureDiffuseColor();
+                // TODO: Figure out what getTextureDiffuseColor was replaced by
+                // return ((SheepPlushieBlock) state.getBlock()).getColor().getTextureDiffuseColor();
+                return 0;
             }
         }), ModBlocks.DYED_SHEEP_PLUSHIES.asList().toArray(new Block[0]));
     }

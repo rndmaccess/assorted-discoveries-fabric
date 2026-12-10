@@ -2,7 +2,6 @@ package rndm_access.assorteddiscoveries.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -17,14 +16,14 @@ public class SheepPlushieBlock extends PlushieBlock {
     private static final EnumMap<Direction, VoxelShape> SHAPES = ShapeHelper.makeShapeRotMap(
             Block.box(4.0D, 0.0D, 2.0D, 12.0D, 12.0D, 14.0D)
     );
-    private final DyeColor color;
+    private final SheepPlushieColor color;
 
-    public SheepPlushieBlock(DyeColor color, BlockBehaviour.Properties properties) {
+    public SheepPlushieBlock(SheepPlushieColor color, BlockBehaviour.Properties properties) {
         super(properties);
         this.color = color;
     }
 
-    public DyeColor getColor() {
+    public SheepPlushieColor getColor() {
         return color;
     }
 

@@ -10,7 +10,7 @@
               "type": "minecraft:set_count",
               "condition": {
                 "type": "minecraft:match_block",
-                "blocks": "assorted-discoveries:calcite_slab",
+                "blocks": "assorted-discoveries:mossy_polished_calcite_brick_slab",
                 "state": {
                   "type": "double"
                 }
@@ -21,11 +21,11 @@
               "type": "minecraft:explosion_decay"
             }
           ],
-          "name": "assorted-discoveries:calcite_slab"
+          "name": "assorted-discoveries:mossy_polished_calcite_brick_slab"
         }
       ],
       "rolls": 1
     }
   ],
-  "random_sequence": "assorted-discoveries:blocks/calcite_slab"
+  "random_sequence": "assorted-discoveries:blocks/mossy_polished_calcite_brick_slab"
 }

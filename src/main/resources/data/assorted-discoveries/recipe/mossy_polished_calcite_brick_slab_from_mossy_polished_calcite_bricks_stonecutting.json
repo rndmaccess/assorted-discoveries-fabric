@@ -1,12 +1,9 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "building",
-  "ingredients": [
-    "minecraft:vine",
-    "assorted-discoveries:calcite_bricks"
-  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "assorted-discoveries:mossy_polished_calcite_bricks",
   "result": {
-    "id": "assorted-discoveries:mossy_calcite_bricks"
+    "id": "assorted-discoveries:mossy_polished_calcite_brick_slab",
+    "count": 2
   },
   "fabric:load_conditions": [
     {

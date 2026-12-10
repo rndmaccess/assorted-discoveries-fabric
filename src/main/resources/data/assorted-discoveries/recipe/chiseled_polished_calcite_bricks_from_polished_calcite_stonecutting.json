@@ -1,8 +1,8 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": "assorted-discoveries:polished_calcite",
+  "ingredient": "minecraft:polished_calcite",
   "result": {
-    "id": "assorted-discoveries:calcite_bricks",
+    "id": "assorted-discoveries:chiseled_polished_calcite_bricks",
     "count": 1
   },
   "fabric:load_conditions": [

@@ -6,10 +6,10 @@
     "#"
   ],
   "key": {
-    "#": "assorted-discoveries:calcite_brick_slab"
+    "#": "minecraft:polished_calcite_brick_slab"
   },
   "result": {
-    "id": "assorted-discoveries:chiseled_calcite_bricks"
+    "id": "assorted-discoveries:chiseled_polished_calcite_bricks"
   },
   "fabric:load_conditions": [
     {

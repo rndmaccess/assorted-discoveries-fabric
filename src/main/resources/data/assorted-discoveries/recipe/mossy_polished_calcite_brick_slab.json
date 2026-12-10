@@ -1,12 +1,15 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:crafting_shaped",
   "category": "building",
-  "ingredients": [
-    "minecraft:moss_block",
-    "assorted-discoveries:calcite_bricks"
+  "pattern": [
+    "###"
   ],
+  "key": {
+    "#": "assorted-discoveries:mossy_polished_calcite_bricks"
+  },
   "result": {
-    "id": "assorted-discoveries:mossy_calcite_bricks"
+    "id": "assorted-discoveries:mossy_polished_calcite_brick_slab",
+    "count": 6
   },
   "fabric:load_conditions": [
     {

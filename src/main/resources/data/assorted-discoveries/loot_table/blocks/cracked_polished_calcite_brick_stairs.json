@@ -8,11 +8,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "assorted-discoveries:calcite_stairs"
+          "name": "assorted-discoveries:cracked_polished_calcite_brick_stairs"
         }
       ],
       "rolls": 1
     }
   ],
-  "random_sequence": "assorted-discoveries:blocks/calcite_stairs"
+  "random_sequence": "assorted-discoveries:blocks/cracked_polished_calcite_brick_stairs"
 }

@@ -78,7 +78,7 @@ public class AssortedDiscoveries implements ModInitializer {
         AssortedDiscoveries.modifyLootTables();
         AssortedDiscoveries.registerVillagerInteractions();
         AssortedDiscoveries.registerStrippableWoodenWalls();
-        AssortedDiscoveries.migrateBlocksAndItems();
+        AssortedDiscoveries.addAliases();
 
         // World Generation Registries
         ModFeatureTypes.register();
@@ -90,7 +90,7 @@ public class AssortedDiscoveries implements ModInitializer {
         LandPathTypeRegistry.register(ModBlocks.WITCHS_CRADLE, PathType.DAMAGING, PathType.DAMAGING);
     }
 
-    private static void migrateBlocksAndItems() {
+    private static void addAliases() {
         String oldId = "assorted-discoveries";
 
         // Migrate blocks when possible
@@ -113,41 +113,56 @@ public class AssortedDiscoveries implements ModInitializer {
             }
         }
 
-        // migrate calcite slab
-        String calciteSlab = "calcite_slab";
-        BuiltInRegistries.BLOCK.addAlias(
-                Identifier.fromNamespaceAndPath(oldId, calciteSlab),
-                Identifier.withDefaultNamespace(calciteSlab)
-        );
-        BuiltInRegistries.ITEM.addAlias(
-                Identifier.fromNamespaceAndPath(oldId, calciteSlab),
-                Identifier.withDefaultNamespace(calciteSlab)
-        );
+        aliasToVanilla("calcite_slab");
+        aliasToVanilla("calcite_stairs");
+        aliasToVanilla("calcite_wall");
+        aliasToVanilla("calcite_bricks", "polished_calcite_bricks");
+        aliasToVanilla("calcite_brick_slab", "polished_calcite_brick_slab");
+        aliasToVanilla("calcite_brick_stairs", "polished_calcite_brick_stairs");
+        aliasToVanilla("calcite_brick_wall", "polished_calcite_brick_wall");
+        aliasToVanilla("polished_calcite");
+        aliasToVanilla("polished_calcite_slab");
+        aliasToVanilla("polished_calcite_stairs");
+        aliasToVanilla("polished_calcite_wall");
+        aliasToVanilla("snow_bricks");
+        aliasToVanilla("snow_brick_slab");
+        aliasToVanilla("snow_brick_stairs");
+        aliasToVanilla("snow_brick_wall");
 
-        // migrate calcite stairs
-        String calciteStairs = "calcite_stairs";
-        BuiltInRegistries.BLOCK.addAlias(
-                Identifier.fromNamespaceAndPath(oldId, calciteStairs),
-                Identifier.withDefaultNamespace(calciteStairs)
-        );
-        BuiltInRegistries.ITEM.addAlias(
-                Identifier.fromNamespaceAndPath(oldId, calciteStairs),
-                Identifier.withDefaultNamespace(calciteStairs)
-        );
-
-        // migrate calcite walls
-        String calciteWall = "calcite_wall";
-        BuiltInRegistries.BLOCK.addAlias(
-                Identifier.fromNamespaceAndPath(oldId, calciteWall),
-                Identifier.withDefaultNamespace(calciteWall)
-        );
-        BuiltInRegistries.ITEM.addAlias(
-                Identifier.fromNamespaceAndPath(oldId, calciteWall),
-                Identifier.withDefaultNamespace(calciteWall)
-        );
+        aliasModEntry("mossy_calcite_bricks", "mossy_polished_calcite_bricks");
+        aliasModEntry("mossy_calcite_brick_slab", "mossy_polished_calcite_brick_slab");
+        aliasModEntry("mossy_calcite_brick_stairs", "mossy_polished_calcite_brick_stairs");
+        aliasModEntry("mossy_calcite_brick_wall", "mossy_polished_calcite_brick_wall");
+        aliasModEntry("cracked_calcite_bricks", "cracked_polished_calcite_bricks");
+        aliasModEntry("cracked_calcite_brick_slab", "cracked_polished_calcite_brick_slab");
+        aliasModEntry("cracked_calcite_brick_stairs", "cracked_polished_calcite_brick_stairs");
+        aliasModEntry("cracked_calcite_brick_wall", "cracked_polished_calcite_brick_wall");
+        aliasModEntry("chiseled_calcite_bricks", "chiseled_polished_calcite_bricks");
 
         BuiltInRegistries.BLOCK_ENTITY_TYPE.addAlias(Identifier.fromNamespaceAndPath(oldId, "dyed_campfire"),
                 Identifier.fromNamespaceAndPath(MOD_ID, "dyed_campfire"));
+    }
+
+    private static void aliasToVanilla(String path) {
+        aliasToVanilla(path, path);
+    }
+
+    private static void aliasToVanilla(String oldPath, String vanillaPath) {
+        String oldModId = "assorted-discoveries";
+
+        Identifier oldId = Identifier.fromNamespaceAndPath(oldModId, oldPath);
+        Identifier newId = Identifier.withDefaultNamespace(vanillaPath);
+        BuiltInRegistries.BLOCK.addAlias(oldId, newId);
+        BuiltInRegistries.ITEM.addAlias(oldId, newId);
+    }
+
+    private static void aliasModEntry(String oldPath, String newPath) {
+        String oldModId = "assorted-discoveries";
+
+        Identifier oldId = Identifier.fromNamespaceAndPath(oldModId, oldPath);
+        Identifier newId = Identifier.fromNamespaceAndPath(MOD_ID, newPath);
+        BuiltInRegistries.BLOCK.addAlias(oldId, newId);
+        BuiltInRegistries.ITEM.addAlias(oldId, newId);
     }
 
     public static Identifier makeModId(String path) {

@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_rabbit_plushie",
-  "textures": {
-    "atlas": "assorted-discoveries:block/toast_rabbit_plushie",
-    "particle": "minecraft:block/white_wool"
-  }
-}

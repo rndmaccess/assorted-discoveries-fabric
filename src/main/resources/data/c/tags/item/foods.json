@@ -3,11 +3,11 @@
   "values": [
     "#c:foods/pudding",
     "#c:foods/cooked_egg",
-    "assorted-discoveries:warped_forage_mix",
-    "assorted-discoveries:crimson_forage_mix",
-    "assorted-discoveries:forests_bounty",
-    "assorted-discoveries:witchs_cradle_branch",
-    "assorted-discoveries:spruce_cone",
-    "assorted-discoveries:dried_blood_kelp"
+    "assorteddiscoveries:warped_forage_mix",
+    "assorteddiscoveries:crimson_forage_mix",
+    "assorteddiscoveries:forests_bounty",
+    "assorteddiscoveries:witchs_cradle_branch",
+    "assorteddiscoveries:spruce_cone",
+    "assorteddiscoveries:dried_blood_kelp"
   ]
 }

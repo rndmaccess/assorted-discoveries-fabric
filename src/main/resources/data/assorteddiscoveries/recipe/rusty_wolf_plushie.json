@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "wolf_plushies",
+  "pattern": [
+    "RRR",
+    "BIB",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "R": "minecraft:brown_wool",
+    "B": "minecraft:black_wool",
+    "I": "#c:bones"
+  },
+  "result": {
+    "id": "assorteddiscoveries:rusty_wolf_plushie"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_wolf_plushies"
+    }
+  ]
+}

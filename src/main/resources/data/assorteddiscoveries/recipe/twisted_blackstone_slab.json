@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "assorteddiscoveries:twisted_blackstone"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:twisted_blackstone_slab",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_twisted_blackstone"
+    }
+  ]
+}

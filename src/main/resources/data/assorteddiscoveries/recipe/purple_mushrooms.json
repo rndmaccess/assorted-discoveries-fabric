@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:purple_mushroom_crate"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:purple_mushroom",
+    "count": 9
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_purple_mushrooms"
+    }
+  ]
+}

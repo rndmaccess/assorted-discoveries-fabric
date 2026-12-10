@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:cindersnap_berries",
+    "assorteddiscoveries:cindersnap_berries",
+    "assorteddiscoveries:cindersnap_berries",
+    "#c:crimson_vegetation",
+    "#c:crimson_vegetation",
+    "#c:crimson_vegetation"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:crimson_forage_mix"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_cindersnap_berries",
+        "enable_crimson_forage_mix"
+      ]
+    }
+  ]
+}

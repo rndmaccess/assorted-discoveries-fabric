@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:spruce_cone_crate"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:spruce_cone",
+    "count": 9
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_forests_bounty"
+    }
+  ]
+}

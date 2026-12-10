@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:nether_bricks",
+    "#c:crimson_vegetation"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:weeping_nether_bricks"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_weeping_nether_bricks"
+    }
+  ]
+}

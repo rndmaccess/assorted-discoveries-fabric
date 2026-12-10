@@ -1,9 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_planter_box_one_side",
-  "textures": {
-    "side": "assorted-discoveries:block/birch_planter_box_side_middle",
-    "top": "assorted-discoveries:block/birch_planter_box_top",
-    "bottom": "minecraft:block/birch_planks",
-    "soil": "minecraft:block/farmland_moist"
-  }
-}

@@ -1,0 +1,7 @@
+{
+  "parent": "assorteddiscoveries:block/template_pig_plushie",
+  "textures": {
+    "particle": "minecraft:block/orange_wool",
+    "atlas": "assorteddiscoveries:block/warm_pig_plushie"
+  }
+}

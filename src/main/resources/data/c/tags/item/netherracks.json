@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:twisted_netherrack",
-    "assorted-discoveries:weeping_netherrack"
+    "assorteddiscoveries:twisted_netherrack",
+    "assorteddiscoveries:weeping_netherrack"
   ]
 }

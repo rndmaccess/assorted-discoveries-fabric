@@ -48,7 +48,7 @@ import rndm_access.assorteddiscoveries.dispenser_behaviors.EndBoneMealDispenserB
 import java.util.Optional;
 
 public class AssortedDiscoveries implements ModInitializer {
-    public static final String MOD_ID = "assorted-discoveries";
+    public static final String MOD_ID = "assorteddiscoveries";
     public static final Logger LOGGER = LoggerFactory.getLogger("AssortedDiscoveries");
     private static final ResourceKey<@NotNull CreativeModeTab> MOD_CREATIVE_TAB_KEY = ResourceKey.create(
             Registries.CREATIVE_MODE_TAB, makeModId("item_group"));
@@ -59,6 +59,8 @@ public class AssortedDiscoveries implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        migrateBlocksAndItems();
+
         // Config
         // We start parsing the config file here so we don't accidentally
         // create backups if there is a dependency problem
@@ -86,6 +88,66 @@ public class AssortedDiscoveries implements ModInitializer {
         LandPathTypeRegistry.register(ModBlocks.CINDERSNAP_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
         LandPathTypeRegistry.register(ModBlocks.FROSTBITE_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
         LandPathTypeRegistry.register(ModBlocks.WITCHS_CRADLE, PathType.DAMAGING, PathType.DAMAGING);
+    }
+
+    private static void migrateBlocksAndItems() {
+        String oldId = "assorted-discoveries";
+
+        // Migrate blocks when possible
+        for (Identifier id : BuiltInRegistries.BLOCK.keySet()) {
+            if (id.getNamespace().equals(MOD_ID)) {
+                BuiltInRegistries.BLOCK.addAlias(
+                        Identifier.fromNamespaceAndPath(oldId, id.getPath()),
+                        id
+                );
+            }
+        }
+
+        // Migrate items when possible
+        for (Identifier id : BuiltInRegistries.ITEM.keySet()) {
+            if (id.getNamespace().equals(MOD_ID)) {
+                BuiltInRegistries.ITEM.addAlias(
+                        Identifier.fromNamespaceAndPath(oldId, id.getPath()),
+                        id
+                );
+            }
+        }
+
+        // migrate calcite slab
+        String calciteSlab = "calcite_slab";
+        BuiltInRegistries.BLOCK.addAlias(
+                Identifier.fromNamespaceAndPath(oldId, calciteSlab),
+                Identifier.withDefaultNamespace(calciteSlab)
+        );
+        BuiltInRegistries.ITEM.addAlias(
+                Identifier.fromNamespaceAndPath(oldId, calciteSlab),
+                Identifier.withDefaultNamespace(calciteSlab)
+        );
+
+        // migrate calcite stairs
+        String calciteStairs = "calcite_stairs";
+        BuiltInRegistries.BLOCK.addAlias(
+                Identifier.fromNamespaceAndPath(oldId, calciteStairs),
+                Identifier.withDefaultNamespace(calciteStairs)
+        );
+        BuiltInRegistries.ITEM.addAlias(
+                Identifier.fromNamespaceAndPath(oldId, calciteStairs),
+                Identifier.withDefaultNamespace(calciteStairs)
+        );
+
+        // migrate calcite walls
+        String calciteWall = "calcite_wall";
+        BuiltInRegistries.BLOCK.addAlias(
+                Identifier.fromNamespaceAndPath(oldId, calciteWall),
+                Identifier.withDefaultNamespace(calciteWall)
+        );
+        BuiltInRegistries.ITEM.addAlias(
+                Identifier.fromNamespaceAndPath(oldId, calciteWall),
+                Identifier.withDefaultNamespace(calciteWall)
+        );
+
+        BuiltInRegistries.BLOCK_ENTITY_TYPE.addAlias(Identifier.fromNamespaceAndPath(oldId, "dyed_campfire"),
+                Identifier.fromNamespaceAndPath(MOD_ID, "dyed_campfire"));
     }
 
     public static Identifier makeModId(String path) {

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "dyed_lanterns",
+  "ingredients": [
+    "minecraft:orange_dye",
+    "minecraft:lantern"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:orange_lantern"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_dyed_lanterns"
+    }
+  ]
+}

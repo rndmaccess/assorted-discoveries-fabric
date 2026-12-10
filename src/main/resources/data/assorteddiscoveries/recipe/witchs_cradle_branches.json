@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:witchs_cradle_crate"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:witchs_cradle_branch",
+    "count": 9
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_witchs_cradles"
+    }
+  ]
+}

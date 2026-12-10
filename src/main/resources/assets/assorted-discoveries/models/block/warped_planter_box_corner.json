@@ -1,9 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_planter_box_corner",
-  "textures": {
-    "side": "assorted-discoveries:block/warped_planter_box_side_corner",
-    "top": "assorted-discoveries:block/warped_planter_box_top",
-    "bottom": "minecraft:block/warped_planks",
-    "soil": "minecraft:block/soul_soil"
-  }
-}

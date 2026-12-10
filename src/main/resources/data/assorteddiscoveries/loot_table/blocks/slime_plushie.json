@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "assorteddiscoveries:slime_plushie",
+                "state": {
+                  "stack_size": "2"
+                }
+              },
+              "count": 2
+            },
+            {
+              "type": "minecraft:set_count",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "assorteddiscoveries:slime_plushie",
+                "state": {
+                  "stack_size": "3"
+                }
+              },
+              "count": 3
+            }
+          ],
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "assorteddiscoveries:slime_plushie",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "assorteddiscoveries:slime_plushie"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "assorteddiscoveries:blocks/slime_plushie"
+}

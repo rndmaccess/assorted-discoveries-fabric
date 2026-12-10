@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "assorteddiscoveries:stone_tiles",
+  "result": {
+    "id": "assorteddiscoveries:cracked_stone_tiles"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_stone_tiles",
+        "enable_cracked_stone_tiles"
+      ]
+    }
+  ]
+}

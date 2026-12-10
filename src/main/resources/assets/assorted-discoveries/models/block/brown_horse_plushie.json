@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_horse_plushie",
-  "textures": {
-    "particle": "minecraft:block/brown_wool",
-    "atlas": "assorted-discoveries:block/brown_horse_plushie"
-  }
-}

@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "#assorted-discoveries:overworld_planter_boxes",
-    "#assorted-discoveries:soil_slabs"
+    "#assorteddiscoveries:overworld_planter_boxes",
+    "#assorteddiscoveries:soil_slabs"
   ]
 }

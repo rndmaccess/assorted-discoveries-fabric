@@ -1,9 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_planter_box_one_side",
-  "textures": {
-    "side": "assorted-discoveries:block/bamboo_planter_box_side",
-    "top": "assorted-discoveries:block/bamboo_planter_box_top",
-    "bottom": "minecraft:block/bamboo_planks",
-    "soil": "minecraft:block/farmland_moist"
-  }
-}

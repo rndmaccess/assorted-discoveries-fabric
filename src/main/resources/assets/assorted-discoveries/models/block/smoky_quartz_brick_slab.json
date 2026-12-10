@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "assorted-discoveries:block/smoky_quartz_bricks",
-    "top": "assorted-discoveries:block/smoky_quartz_bricks",
-    "side": "assorted-discoveries:block/smoky_quartz_bricks"
-  }
-}

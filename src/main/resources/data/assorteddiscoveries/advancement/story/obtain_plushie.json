@@ -1,0 +1,42 @@
+{
+  "parent": "assorteddiscoveries:story/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "assorteddiscoveries:enderman_plushie"
+    },
+    "title": {
+      "translate": "advancements.assorteddiscoveries.story.obtain_plushie.title"
+    },
+    "description": {
+      "translate": "advancements.assorteddiscoveries.story.obtain_plushie.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_plushie": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#assorteddiscoveries:plushies"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_plushie"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:any_in_category_enabled",
+      "value": "plushies"
+    }
+  ]
+}

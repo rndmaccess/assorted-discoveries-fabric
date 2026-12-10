@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "assorteddiscoveries:bauxite_bricks",
+  "result": {
+    "count": 2,
+    "id": "assorteddiscoveries:bauxite_brick_slab"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_bauxite_bricks",
+        "enable_bauxite"
+      ]
+    }
+  ]
+}

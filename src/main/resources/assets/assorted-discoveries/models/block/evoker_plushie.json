@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_illager_plushie",
-  "textures": {
-    "particle": "minecraft:block/black_wool",
-    "atlas": "assorted-discoveries:block/evoker_plushie"
-  }
-}

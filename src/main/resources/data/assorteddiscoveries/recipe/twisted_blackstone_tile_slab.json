@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:twisted_blackstone_tiles"
+  },
+  "result": {
+    "id": "assorteddiscoveries:twisted_blackstone_tile_slab",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_blackstone_tiles",
+        "enable_twisted_blackstone_tiles"
+      ]
+    }
+  ]
+}

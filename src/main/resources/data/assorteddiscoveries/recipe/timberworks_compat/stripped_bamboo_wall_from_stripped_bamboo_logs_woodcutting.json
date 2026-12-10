@@ -1,0 +1,22 @@
+{
+  "type": "timberworks:woodcutting",
+  "ingredient": "#c:stripped_bamboo_logs",
+  "result": "assorteddiscoveries:stripped_bamboo_wall",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "fabric:all_mods_loaded",
+          "values": [
+            "timberworks"
+          ]
+        },
+        {
+          "condition": "assorteddiscoveries:all_entries_enabled",
+          "value": "enable_stripped_wooden_walls"
+        }
+      ]
+    }
+  ]
+}

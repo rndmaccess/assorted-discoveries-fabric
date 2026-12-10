@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "assorteddiscoveries:cracked_dripstone_tiles",
+  "result": {
+    "id": "assorteddiscoveries:cracked_dripstone_tile_slab",
+    "count": 2
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_polished_dripstone",
+        "enable_dripstone_bricks",
+        "enable_dripstone_tiles",
+        "enable_cracked_dripstone_tiles"
+      ]
+    }
+  ]
+}

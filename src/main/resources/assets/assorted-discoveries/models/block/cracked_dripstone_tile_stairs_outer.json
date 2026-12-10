@@ -1,8 +1,0 @@
-{
-  "parent": "block/outer_stairs",
-  "textures": {
-    "bottom": "assorted-discoveries:block/cracked_dripstone_tiles",
-    "top": "assorted-discoveries:block/cracked_dripstone_tiles",
-    "side": "assorted-discoveries:block/cracked_dripstone_tiles"
-  }
-}

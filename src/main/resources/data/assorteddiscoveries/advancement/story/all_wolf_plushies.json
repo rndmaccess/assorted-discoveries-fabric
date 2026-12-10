@@ -1,0 +1,57 @@
+{
+  "parent": "assorteddiscoveries:story/obtain_plushie",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "assorteddiscoveries:pale_wolf_plushie"
+    },
+    "title": {
+      "translate": "advancements.assorteddiscoveries.story.all_wolf_plushies.title"
+    },
+    "description": {
+      "translate": "advancements.assorteddiscoveries.story.all_wolf_plushies.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_all_wolf_plushies": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "assorteddiscoveries:pale_wolf_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:black_wolf_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:ashen_wolf_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:chestnut_wolf_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:rusty_wolf_plushie"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_all_wolf_plushies"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_wolf_plushies"
+    }
+  ]
+}

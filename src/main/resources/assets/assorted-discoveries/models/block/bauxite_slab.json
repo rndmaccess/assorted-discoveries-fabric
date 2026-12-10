@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "bottom": "assorted-discoveries:block/bauxite",
-    "top": "assorted-discoveries:block/bauxite",
-    "side": "assorted-discoveries:block/bauxite"
-  }
-}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "assorteddiscoveries:white_lantern",
+    "assorteddiscoveries:orange_lantern",
+    "assorteddiscoveries:magenta_lantern",
+    "assorteddiscoveries:light_blue_lantern",
+    "assorteddiscoveries:yellow_lantern",
+    "assorteddiscoveries:lime_lantern",
+    "assorteddiscoveries:pink_lantern",
+    "assorteddiscoveries:gray_lantern",
+    "assorteddiscoveries:light_gray_lantern",
+    "assorteddiscoveries:cyan_lantern",
+    "assorteddiscoveries:purple_lantern",
+    "assorteddiscoveries:blue_lantern",
+    "assorteddiscoveries:brown_lantern",
+    "assorteddiscoveries:green_lantern",
+    "assorteddiscoveries:red_lantern",
+    "assorteddiscoveries:black_lantern"
+  ]
+}

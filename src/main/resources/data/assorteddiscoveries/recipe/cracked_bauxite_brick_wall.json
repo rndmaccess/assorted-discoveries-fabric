@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:cracked_bauxite_bricks"
+  },
+  "result": {
+    "id": "assorteddiscoveries:cracked_bauxite_brick_wall",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_bauxite_bricks",
+        "enable_cracked_bauxite_bricks",
+        "enable_bauxite"
+      ]
+    }
+  ]
+}

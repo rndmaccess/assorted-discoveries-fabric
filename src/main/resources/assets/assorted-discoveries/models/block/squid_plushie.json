@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_squid_plushie",
-  "textures": {
-    "particle": "minecraft:block/blue_wool",
-    "atlas": "assorted-discoveries:block/squid_plushie"
-  }
-}

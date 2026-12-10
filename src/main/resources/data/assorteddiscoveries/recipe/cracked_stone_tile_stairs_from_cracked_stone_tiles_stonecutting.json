@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "assorteddiscoveries:cracked_stone_tiles",
+  "result": {
+    "id": "assorteddiscoveries:cracked_stone_tile_stairs",
+    "count": 1
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_stone_tiles",
+        "enable_cracked_stone_tiles"
+      ]
+    }
+  ]
+}

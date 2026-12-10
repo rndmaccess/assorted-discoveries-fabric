@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#c:crimson_vegetation",
+    "assorteddiscoveries:blackstone_tiles"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:weeping_blackstone_tiles"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_blackstone_tiles",
+        "enable_weeping_blackstone_tiles"
+      ]
+    }
+  ]
+}

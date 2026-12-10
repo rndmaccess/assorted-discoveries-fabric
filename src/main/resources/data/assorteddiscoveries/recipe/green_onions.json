@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:green_onion_crate"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:green_onion",
+    "count": 9
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_green_onions"
+    }
+  ]
+}

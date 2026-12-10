@@ -1,0 +1,22 @@
+{
+  "type": "timberworks:woodcutting",
+  "ingredient": "minecraft:pale_oak_planks",
+  "result": "assorteddiscoveries:pale_oak_rope_ladder",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "fabric:all_mods_loaded",
+          "values": [
+            "timberworks"
+          ]
+        },
+        {
+          "condition": "assorteddiscoveries:all_entries_enabled",
+          "value": "enable_rope_ladders"
+        }
+      ]
+    }
+  ]
+}

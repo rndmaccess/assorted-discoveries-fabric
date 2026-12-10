@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:dripstone_bricks"
+  },
+  "result": {
+    "id": "assorteddiscoveries:dripstone_brick_wall",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_polished_dripstone",
+        "enable_dripstone_bricks"
+      ]
+    }
+  ]
+}

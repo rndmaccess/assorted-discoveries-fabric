@@ -1,9 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_planter_box_two_sides",
-  "textures": {
-    "side": "assorted-discoveries:block/jungle_planter_box_side_middle",
-    "top": "assorted-discoveries:block/jungle_planter_box_top",
-    "bottom": "minecraft:block/jungle_planks",
-    "soil": "minecraft:block/farmland_moist"
-  }
-}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "assorteddiscoveries:noodles",
+    "#c:crops/green_onion"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:noodle_soup"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_green_onions",
+        "enable_noodle_soup"
+      ]
+    }
+  ]
+}

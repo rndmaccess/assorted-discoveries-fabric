@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:green_onion",
+    "assorteddiscoveries:green_onion",
     {
       "id": "#c:crops/scallion",
       "required": false

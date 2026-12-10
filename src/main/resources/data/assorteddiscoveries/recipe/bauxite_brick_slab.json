@@ -1,0 +1,23 @@
+{
+  "type": "crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "assorteddiscoveries:bauxite_bricks"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:bauxite_brick_slab",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_bauxite_bricks",
+        "enable_bauxite"
+      ]
+    }
+  ]
+}

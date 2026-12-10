@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_strider_plushie",
-  "textures": {
-    "particle": "minecraft:block/red_wool",
-    "atlas": "assorted-discoveries:block/strider_plushie"
-  }
-}

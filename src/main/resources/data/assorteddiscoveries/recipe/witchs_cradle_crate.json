@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:witchs_cradle_branch"
+  },
+  "result": {
+    "id": "assorteddiscoveries:witchs_cradle_crate"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_witchs_cradles"
+    }
+  ]
+}

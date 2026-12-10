@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:iron_ladder",
-    "#assorted-discoveries:rope_ladders"
+    "assorteddiscoveries:iron_ladder",
+    "#assorteddiscoveries:rope_ladders"
   ]
 }

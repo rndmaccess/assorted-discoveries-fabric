@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CGC",
+    " C "
+  ],
+  "key": {
+    "C": "assorteddiscoveries:cindersnap_berries",
+    "G": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "assorteddiscoveries:cindersnap_berry_juice"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_cindersnap_berries",
+        "enable_cindersnap_berry_juice"
+      ]
+    }
+  ]
+}

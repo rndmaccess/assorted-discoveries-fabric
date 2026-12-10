@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "assorteddiscoveries:block/green_onion_seeds_bag_top",
+    "bottom": "assorteddiscoveries:block/bag_bottom",
+    "side": "assorteddiscoveries:block/bag_side_tied"
+  }
+}

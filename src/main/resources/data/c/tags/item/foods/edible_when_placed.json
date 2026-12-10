@@ -1,9 +1,9 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:blueberry_pie",
-    "assorted-discoveries:sweet_berry_pie",
-    "assorted-discoveries:chocolate_cake",
-    "assorted-discoveries:red_velvet_cake"
+    "assorteddiscoveries:blueberry_pie",
+    "assorteddiscoveries:sweet_berry_pie",
+    "assorteddiscoveries:chocolate_cake",
+    "assorteddiscoveries:red_velvet_cake"
   ]
 }

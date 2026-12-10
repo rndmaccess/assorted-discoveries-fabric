@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "ingredient": "assorteddiscoveries:nether_smoky_quartz_ore",
+  "result": {
+    "id": "assorteddiscoveries:smoky_quartz"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_smoky_quartz_blocks"
+    }
+  ]
+}

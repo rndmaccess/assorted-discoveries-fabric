@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:noodle_soup",
-    "assorted-discoveries:hoglin_stew",
-    "assorted-discoveries:witchs_cradle_soup"
+    "assorteddiscoveries:noodle_soup",
+    "assorteddiscoveries:hoglin_stew",
+    "assorteddiscoveries:witchs_cradle_soup"
   ]
 }

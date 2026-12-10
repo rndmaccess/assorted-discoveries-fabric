@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "assorteddiscoveries:dripstone_bricks",
+    "assorteddiscoveries:mossy_dripstone_bricks",
+    "assorteddiscoveries:cracked_dripstone_bricks",
+    "assorteddiscoveries:chiseled_dripstone_bricks",
+    "assorteddiscoveries:polished_dripstone",
+    "assorteddiscoveries:dripstone_tiles",
+    "assorteddiscoveries:cracked_dripstone_tiles",
+    "assorteddiscoveries:mossy_dripstone_tiles"
+  ]
+}

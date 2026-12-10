@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "assorteddiscoveries:weeping_blackstone_tiles"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:weeping_blackstone_tile_stairs",
+    "count": 4
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_blackstone_tiles",
+        "enable_weeping_blackstone_tiles"
+      ]
+    }
+  ]
+}

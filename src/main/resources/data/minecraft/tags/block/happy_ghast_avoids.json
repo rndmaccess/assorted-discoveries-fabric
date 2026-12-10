@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:cindersnap_berry_bush",
-    "assorted-discoveries:frostbite_berry_bush",
-    "assorted-discoveries:witchs_cradle"
+    "assorteddiscoveries:cindersnap_berry_bush",
+    "assorteddiscoveries:frostbite_berry_bush",
+    "assorteddiscoveries:witchs_cradle"
   ]
 }

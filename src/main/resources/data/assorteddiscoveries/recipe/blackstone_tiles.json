@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "minecraft:polished_blackstone_bricks"
+  },
+  "result": {
+    "id": "assorteddiscoveries:blackstone_tiles",
+    "count": 4
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_blackstone_tiles"
+    }
+  ]
+}

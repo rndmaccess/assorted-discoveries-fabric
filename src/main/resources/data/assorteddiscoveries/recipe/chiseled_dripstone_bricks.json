@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:dripstone_brick_slab"
+  },
+  "result": {
+    "id": "assorteddiscoveries:chiseled_dripstone_bricks"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_dripstone_bricks"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:mycelium_slab",
-    "assorted-discoveries:podzol_slab"
+    "assorteddiscoveries:mycelium_slab",
+    "assorteddiscoveries:podzol_slab"
   ]
 }

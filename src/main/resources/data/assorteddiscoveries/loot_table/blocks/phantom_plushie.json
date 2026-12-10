@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "assorteddiscoveries:phantom_plushie"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "assorteddiscoveries:blocks/phantom_plushie"
+}

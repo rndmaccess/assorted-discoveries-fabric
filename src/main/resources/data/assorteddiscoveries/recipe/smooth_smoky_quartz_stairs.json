@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "assorteddiscoveries:smooth_smoky_quartz"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:smooth_smoky_quartz_stairs",
+    "count": 4
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_smoky_quartz_blocks",
+        "enable_smooth_smoky_quartz"
+      ]
+    }
+  ]
+}

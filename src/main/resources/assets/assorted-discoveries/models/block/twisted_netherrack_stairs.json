@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "assorted-discoveries:block/twisted_netherrack",
-    "top": "assorted-discoveries:block/twisted_netherrack",
-    "side": "assorted-discoveries:block/twisted_netherrack"
-  }
-}

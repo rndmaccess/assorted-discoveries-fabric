@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "assorted-discoveries",
+  "id": "assorteddiscoveries",
   "version": "${version}",
   "name": "Assorted Discoveries",
   "description": "Experience Minecraft like never before with over 90 new plushies! As well as many other new vanilla style blocks, food, and much, much more with Assorted Discoveries!",
@@ -13,7 +13,7 @@
     "issues": "https://github.com/rndmaccess/assorted-discoveries-fabric/issues"
   },
   "license": "MIT",
-  "icon": "assets/assorted-discoveries/icon.png",
+  "icon": "assets/assorteddiscoveries/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
@@ -27,12 +27,12 @@
     ]
   },
   "mixins": [
-    "assorted-discoveries.mixins.json"
+    "assorteddiscoveries.mixins.json"
   ],
   "custom": {
     "modmenu": {
       "links": {
-        "assorted-discoveries.wiki": "https://rndmaccess.github.io/assorted-discoveries-wiki/",
+        "assorteddiscoveries.wiki": "https://rndmaccess.github.io/assorted-discoveries-wiki/",
         "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/assorted-discoveries",
         "modmenu.modrinth": "https://modrinth.com/mod/assorted-discoveries"
       }

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:purple_mushroom"
+  },
+  "result": {
+    "id": "assorteddiscoveries:purple_mushroom_crate"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_purple_mushrooms"
+    }
+  ]
+}

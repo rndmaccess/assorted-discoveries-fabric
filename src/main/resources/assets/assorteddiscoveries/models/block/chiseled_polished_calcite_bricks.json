@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "minecraft:block/calcite_pillar_top",
+    "side": "assorteddiscoveries:block/chiseled_polished_calcite_bricks"
+  }
+}

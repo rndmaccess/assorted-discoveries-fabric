@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:frostbite_berries",
+    "assorteddiscoveries:frostbite_berries",
+    "assorteddiscoveries:frostbite_berries",
+    "#c:warped_vegetation",
+    "#c:warped_vegetation",
+    "#c:warped_vegetation"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:warped_forage_mix"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_frostbite_berries",
+        "enable_warped_forage_mix"
+      ]
+    }
+  ]
+}

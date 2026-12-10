@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "WWW"
+  ],
+  "key": {
+    "B": "assorteddiscoveries:blueberries",
+    "W": "minecraft:wheat"
+  },
+  "result": {
+    "id": "assorteddiscoveries:blueberry_pie"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_blueberries",
+        "enable_blueberry_pie"
+      ]
+    }
+  ]
+}

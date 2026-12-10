@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:vine",
+    "assorteddiscoveries:stone_tiles"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:mossy_stone_tiles"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_stone_tiles",
+        "enable_mossy_stone_tiles"
+      ]
+    }
+  ]
+}

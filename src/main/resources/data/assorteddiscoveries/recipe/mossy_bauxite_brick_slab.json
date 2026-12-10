@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:mossy_bauxite_bricks"
+  },
+  "result": {
+    "id": "assorteddiscoveries:mossy_bauxite_brick_slab",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_bauxite_bricks",
+        "enable_mossy_bauxite_bricks",
+        "enable_bauxite"
+      ]
+    }
+  ]
+}

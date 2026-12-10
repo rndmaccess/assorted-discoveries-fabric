@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "horse_plushies",
+  "pattern": [
+    "BBB",
+    "bIb",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:brown_wool",
+    "b": "minecraft:black_wool",
+    "I": "#c:leathers"
+  },
+  "result": {
+    "id": "assorteddiscoveries:brown_horse_plushie"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_horse_plushies"
+    }
+  ]
+}

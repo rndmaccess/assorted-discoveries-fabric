@@ -1,9 +1,9 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:blueberry_bush",
-    "assorted-discoveries:witchs_cradle",
-    "assorted-discoveries:green_onions",
-    "assorted-discoveries:wild_green_onions"
+    "assorteddiscoveries:blueberry_bush",
+    "assorteddiscoveries:witchs_cradle",
+    "assorteddiscoveries:green_onions",
+    "assorteddiscoveries:wild_green_onions"
   ]
 }

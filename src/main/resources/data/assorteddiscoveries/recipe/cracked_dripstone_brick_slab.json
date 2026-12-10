@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "assorteddiscoveries:cracked_dripstone_bricks"
+  },
+  "result": {
+    "id": "assorteddiscoveries:cracked_dripstone_brick_slab",
+    "count": 6
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_polished_dripstone",
+        "enable_dripstone_bricks",
+        "enable_cracked_dripstone_bricks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "parent": "assorteddiscoveries:story/obtain_plushie",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "assorteddiscoveries:plains_villager_plushie"
+    },
+    "title": {
+      "translate": "advancements.assorteddiscoveries.story.all_villager_plushies.title"
+    },
+    "description": {
+      "translate": "advancements.assorteddiscoveries.story.all_villager_plushies.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_all_villager_plushies": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "assorteddiscoveries:plains_villager_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:desert_villager_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:jungle_villager_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:savanna_villager_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:snowy_villager_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:swamp_villager_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:taiga_villager_plushie"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_all_villager_plushies"
+    ]
+  ],
+  "rewards": {
+    "experience": 200
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_villager_plushies"
+    }
+  ]
+}

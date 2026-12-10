@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CGC",
+    " C "
+  ],
+  "key": {
+    "C": "minecraft:sweet_berries",
+    "G": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "assorteddiscoveries:sweet_berry_juice"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_sweet_berry_juice"
+    }
+  ]
+}

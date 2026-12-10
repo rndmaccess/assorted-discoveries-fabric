@@ -1,0 +1,78 @@
+{
+  "parent": "assorteddiscoveries:story/obtain_plushie",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "assorteddiscoveries:ocelot_plushie"
+    },
+    "title": {
+      "translate": "advancements.assorteddiscoveries.story.all_cat_plushies.title"
+    },
+    "description": {
+      "translate": "advancements.assorteddiscoveries.story.all_cat_plushies.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_all_cat_plushies": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "assorteddiscoveries:ocelot_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:white_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:tabby_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:tuxedo_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:red_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:siamese_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:british_shorthair_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:calico_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:persian_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:ragdoll_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:black_cat_plushie"
+          },
+          {
+            "items": "assorteddiscoveries:jellie_cat_plushie"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_all_cat_plushies"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_cat_plushies"
+    }
+  ]
+}

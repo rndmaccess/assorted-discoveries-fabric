@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "assorteddiscoveries:smooth_smoky_quartz",
+  "result": {
+    "id": "assorteddiscoveries:smooth_smoky_quartz_slab",
+    "count": 2
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_smoky_quartz_blocks",
+        "enable_smooth_smoky_quartz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:vine",
+    "assorteddiscoveries:bauxite_bricks"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:mossy_bauxite_bricks"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": [
+        "enable_bauxite_bricks",
+        "enable_mossy_bauxite_bricks",
+        "enable_bauxite"
+      ]
+    }
+  ]
+}

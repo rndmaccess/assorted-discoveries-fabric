@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:caramel_block"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:caramel",
+    "count": 9
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_caramel_apple"
+    }
+  ]
+}

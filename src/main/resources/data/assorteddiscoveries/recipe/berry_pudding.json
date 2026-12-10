@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "assorteddiscoveries:pudding",
+    "#c:foods/berry",
+    "#c:foods/berry"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:berry_pudding"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_pudding"
+    }
+  ]
+}

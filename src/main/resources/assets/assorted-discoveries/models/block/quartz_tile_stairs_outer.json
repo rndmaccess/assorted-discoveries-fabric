@@ -1,8 +1,0 @@
-{
-  "parent": "block/outer_stairs",
-  "textures": {
-    "bottom": "assorted-discoveries:block/quartz_tiles",
-    "top": "assorted-discoveries:block/quartz_tiles",
-    "side": "assorted-discoveries:block/quartz_tiles"
-  }
-}

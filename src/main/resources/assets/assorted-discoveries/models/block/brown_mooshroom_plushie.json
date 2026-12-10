@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_mooshroom_plushie",
-  "textures": {
-    "particle": "minecraft:block/brown_wool",
-    "atlas": "assorted-discoveries:block/brown_mooshroom_plushie"
-  }
-}

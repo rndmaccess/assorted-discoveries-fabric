@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab_top",
-  "textures": {
-    "bottom": "assorted-discoveries:block/stone_tiles",
-    "top": "assorted-discoveries:block/stone_tiles",
-    "side": "assorted-discoveries:block/stone_tiles"
-  }
-}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cooked_porkchop",
+    "minecraft:nether_wart",
+    "minecraft:crimson_fungus",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:hoglin_stew"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_hoglin_stew"
+    }
+  ]
+}

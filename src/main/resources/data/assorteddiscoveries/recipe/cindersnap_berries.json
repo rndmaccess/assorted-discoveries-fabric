@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "assorteddiscoveries:cindersnap_berry_crate"
+  ],
+  "result": {
+    "id": "assorteddiscoveries:cindersnap_berries",
+    "count": 9
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_cindersnap_berries"
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:packed_snow",
-    "assorted-discoveries:grass_slab",
-    "assorted-discoveries:podzol_slab",
-    "assorted-discoveries:mycelium_slab",
-    "assorted-discoveries:dirt_path_slab",
-    "assorted-discoveries:dirt_slab",
-    "assorted-discoveries:rooted_dirt_slab",
-    "assorted-discoveries:coarse_dirt_slab",
-    "#assorted-discoveries:snow_slabs",
-    "#assorted-discoveries:snow_stairs",
-    "#assorted-discoveries:snow_walls"
+    "assorteddiscoveries:packed_snow",
+    "assorteddiscoveries:grass_slab",
+    "assorteddiscoveries:podzol_slab",
+    "assorteddiscoveries:mycelium_slab",
+    "assorteddiscoveries:dirt_path_slab",
+    "assorteddiscoveries:dirt_slab",
+    "assorteddiscoveries:rooted_dirt_slab",
+    "assorteddiscoveries:coarse_dirt_slab",
+    "#assorteddiscoveries:snow_slabs",
+    "#assorteddiscoveries:snow_stairs",
+    "#assorteddiscoveries:snow_walls"
   ]
 }

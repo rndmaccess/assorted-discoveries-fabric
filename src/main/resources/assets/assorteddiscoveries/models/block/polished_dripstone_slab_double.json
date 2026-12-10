@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "assorteddiscoveries:block/polished_dripstone",
+    "side": "assorteddiscoveries:block/polished_dripstone_slab_side"
+  }
+}

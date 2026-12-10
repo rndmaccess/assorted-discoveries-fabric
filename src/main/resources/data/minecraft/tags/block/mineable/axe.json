@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:purple_mushroom_block",
-    "#assorted-discoveries:dyed_campfires",
-    "#assorted-discoveries:overworld_planter_boxes",
-    "#assorted-discoveries:nether_planter_boxes",
-    "#assorted-discoveries:wooden_walls",
-    "#assorted-discoveries:rope_ladders",
-    "#assorted-discoveries:crates"
+    "assorteddiscoveries:purple_mushroom_block",
+    "#assorteddiscoveries:dyed_campfires",
+    "#assorteddiscoveries:overworld_planter_boxes",
+    "#assorteddiscoveries:nether_planter_boxes",
+    "#assorteddiscoveries:wooden_walls",
+    "#assorteddiscoveries:rope_ladders",
+    "#assorteddiscoveries:crates"
   ]
 }

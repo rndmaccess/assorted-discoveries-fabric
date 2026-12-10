@@ -1,7 +1,0 @@
-{
-  "parent": "assorted-discoveries:block/template_wolf_plushie_sitting",
-  "textures": {
-    "atlas": "assorted-discoveries:block/black_wolf_plushie",
-    "particle": "block/black_wool"
-  }
-}

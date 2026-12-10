@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "assorteddiscoveries:blood_kelp",
+  "result": {
+    "id": "assorteddiscoveries:dried_blood_kelp"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "assorteddiscoveries:all_entries_enabled",
+      "value": "enable_blood_kelp"
+    }
+  ]
+}

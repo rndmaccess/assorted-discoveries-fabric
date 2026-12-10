@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    "assorted-discoveries:packed_snow_wall",
-    "assorted-discoveries:snow_brick_wall"
+    "assorted-discoveries:packed_snow_wall"
   ]
 }

@@ -32,11 +32,9 @@
     "assorted-discoveries:twisted_blackstone",
     "assorted-discoveries:weeping_blackstone",
     "assorted-discoveries:quartz_tiles",
-    "assorted-discoveries:calcite_bricks",
-    "assorted-discoveries:mossy_calcite_bricks",
-    "assorted-discoveries:cracked_calcite_bricks",
-    "assorted-discoveries:chiseled_calcite_bricks",
-    "assorted-discoveries:polished_calcite",
+    "assorted-discoveries:mossy_polished_calcite_bricks",
+    "assorted-discoveries:cracked_polished_calcite_bricks",
+    "assorted-discoveries:chiseled_polished_calcite_bricks",
     "assorted-discoveries:smoky_quartz_tiles"
   ]
 }

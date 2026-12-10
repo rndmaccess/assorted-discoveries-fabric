@@ -1,6 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "assorted-discoveries:block/calcite_bricks"
-  }
-}

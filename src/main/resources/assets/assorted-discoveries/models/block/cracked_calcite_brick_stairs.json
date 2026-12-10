@@ -1,8 +1,0 @@
-{
-  "parent": "block/stairs",
-  "textures": {
-    "bottom": "assorted-discoveries:block/cracked_calcite_bricks",
-    "top": "assorted-discoveries:block/cracked_calcite_bricks",
-    "side": "assorted-discoveries:block/cracked_calcite_bricks"
-  }
-}

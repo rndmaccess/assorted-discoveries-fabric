@@ -1,8 +1,0 @@
-{
-  "parent": "block/stairs",
-  "textures": {
-    "bottom": "assorted-discoveries:block/snow_bricks",
-    "top": "assorted-discoveries:block/snow_bricks",
-    "side": "assorted-discoveries:block/snow_bricks"
-  }
-}

@@ -79,8 +79,8 @@ public final class ModBlocks {
     public static final Block GOLD_RABBIT_PLUSHIE = registerRabbitPlushie(ModBlockIds.GOLD_RABBIT_PLUSHIE_KEY);
     public static final Block TOAST_RABBIT_PLUSHIE = registerRabbitPlushie(ModBlockIds.TOAST_RABBIT_PLUSHIE_KEY);
     public static final Block SALT_RABBIT_PLUSHIE = registerRabbitPlushie(ModBlockIds.SALT_RABBIT_PLUSHIE_KEY);
-    public static final ColorCollection<Block> DYED_SHEEP_PLUSHIES
-            = ColorCollection.registerBlocks(ModBlockIds.DYED_SHEEP_KEYS, ModBlocks::register, SheepPlushieBlock::new,
+    public static final SheepPlushieColorCollection<Block> DYED_SHEEP_PLUSHIES = SheepPlushieColorCollection.registerBlocks(
+                    ModBlockIds.DYED_SHEEP_KEYS, ModBlocks::register, SheepPlushieBlock::new,
             (color) -> makePlushieSettings());
     public static final Block SKELETON_PLUSHIE
             = register(ModBlockIds.SKELETON_PLUSHIE_KEY, SkeletonPlushieBlock::new, makePlushieSettings());
@@ -246,13 +246,6 @@ public final class ModBlocks {
     public static final Block CHERRY_ROPE_LADDER = registerRopeLadder(ModBlockIds.CHERRY_ROPE_LADDER_KEY);
     public static final Block PALE_OAK_ROPE_LADDER = registerRopeLadder(ModBlockIds.PALE_OAK_ROPE_LADDER_KEY);
     public static final Block IRON_LADDER = registerIronLadder();
-    public static final Block SNOW_BRICKS = registerSimple(ModBlockIds.SNOW_BRICKS_KEY, makeSnowBrickSettings());
-    public static final Block SNOW_BRICK_STAIRS
-            = registerStairs(ModBlockIds.SNOW_BRICK_STAIRS_KEY, makeSnowBrickSettings(), SNOW_BRICKS);
-    public static final Block SNOW_BRICK_SLAB
-            = registerSlab(ModBlockIds.SNOW_BRICK_SLAB_KEY, makeSnowBrickSettings());
-    public static final Block SNOW_BRICK_WALL
-            = registerWall(ModBlockIds.SNOW_BRICK_WALL_KEY, makeSnowBrickSettings());
     public static final Block PACKED_SNOW
             = registerSimple(ModBlockIds.PACKED_SNOW_KEY, makePackedSnowSettings());
     public static final Block PACKED_SNOW_STAIRS
@@ -545,32 +538,24 @@ public final class ModBlocks {
             = registerSlab(ModBlockIds.QUARTZ_TILE_SLAB_KEY, makeQuartzTileSettings());
     public static final Block QUARTZ_TILE_WALL
             = registerWall(ModBlockIds.QUARTZ_TILE_WALL_KEY, makeQuartzTileSettings());
-    public static final Block CALCITE_BRICKS
-            = registerSimple(ModBlockIds.CALCITE_BRICKS_KEY, makeCalciteSettings());
-    public static final Block CALCITE_BRICK_STAIRS
-            = registerStairs(ModBlockIds.CALCITE_BRICK_STAIRS_KEY, makeCalciteSettings(), CALCITE_BRICKS);
-    public static final Block CALCITE_BRICK_SLAB
-            = registerSlab(ModBlockIds.CALCITE_BRICK_SLAB_KEY, makeCalciteSettings());
-    public static final Block CALCITE_BRICK_WALL
-            = registerWall(ModBlockIds.CALCITE_BRICK_WALL_KEY, makeCalciteSettings());
-    public static final Block MOSSY_CALCITE_BRICKS
-            = registerSimple(ModBlockIds.MOSSY_CALCITE_BRICKS_KEY, makeCalciteSettings());
-    public static final Block MOSSY_CALCITE_BRICK_STAIRS
-            = registerStairs(ModBlockIds.MOSSY_CALCITE_BRICK_STAIRS_KEY, makeCalciteSettings(), MOSSY_CALCITE_BRICKS);
-    public static final Block MOSSY_CALCITE_BRICK_SLAB
-            = registerSlab(ModBlockIds.MOSSY_CALCITE_BRICK_SLAB_KEY, makeCalciteSettings());
-    public static final Block MOSSY_CALCITE_BRICK_WALL = registerWall(ModBlockIds.MOSSY_CALCITE_BRICK_WALL_KEY,
+    public static final Block MOSSY_POLISHED_CALCITE_BRICKS
+            = registerSimple(ModBlockIds.MOSSY_POLISHED_CALCITE_BRICKS_KEY, makeCalciteSettings());
+    public static final Block MOSSY_POLISHED_CALCITE_BRICK_STAIRS
+            = registerStairs(ModBlockIds.MOSSY_POLISHED_CALCITE_BRICK_STAIRS_KEY, makeCalciteSettings(), MOSSY_POLISHED_CALCITE_BRICKS);
+    public static final Block MOSSY_POLISHED_CALCITE_BRICK_SLAB
+            = registerSlab(ModBlockIds.MOSSY_POLISHED_CALCITE_BRICK_SLAB_KEY, makeCalciteSettings());
+    public static final Block MOSSY_POLISHED_CALCITE_BRICK_WALL = registerWall(ModBlockIds.MOSSY_POLISHED_CALCITE_BRICK_WALL_KEY,
             makeCalciteSettings());
-    public static final Block CRACKED_CALCITE_BRICKS
-            = registerSimple(ModBlockIds.CRACKED_CALCITE_BRICKS_KEY, makeCalciteSettings());
-    public static final Block CRACKED_CALCITE_BRICK_STAIRS
-            = registerStairs(ModBlockIds.CRACKED_CALCITE_BRICK_STAIRS_KEY,
-            makeCalciteSettings(), CRACKED_CALCITE_BRICKS);
-    public static final Block CRACKED_CALCITE_BRICK_SLAB = registerSlab(ModBlockIds.CRACKED_CALCITE_BRICK_SLAB_KEY,
+    public static final Block CRACKED_POLISHED_CALCITE_BRICKS
+            = registerSimple(ModBlockIds.CRACKED_POLISHED_CALCITE_BRICKS_KEY, makeCalciteSettings());
+    public static final Block CRACKED_POLISHED_CALCITE_BRICK_STAIRS
+            = registerStairs(ModBlockIds.CRACKED_POLISHED_CALCITE_BRICK_STAIRS_KEY,
+            makeCalciteSettings(), CRACKED_POLISHED_CALCITE_BRICKS);
+    public static final Block CRACKED_POLISHED_CALCITE_BRICK_SLAB = registerSlab(ModBlockIds.CRACKED_POLISHED_CALCITE_BRICK_SLAB_KEY,
             makeCalciteSettings());
-    public static final Block CRACKED_CALCITE_BRICK_WALL = registerWall(ModBlockIds.CRACKED_CALCITE_BRICK_WALL_KEY,
+    public static final Block CRACKED_POLISHED_CALCITE_BRICK_WALL = registerWall(ModBlockIds.CRACKED_POLISHED_CALCITE_BRICK_WALL_KEY,
             makeCalciteSettings());
-    public static final Block CHISELED_CALCITE_BRICKS
+    public static final Block CHISELED_POLISHED_CALCITE_BRICKS
             = registerPillar(ModBlockIds.CHISELED_CALCITE_BRICKS_KEY, makeCalciteSettings());
     public static final Block DRIPSTONE_BRICKS
             = registerSimple(ModBlockIds.DRIPSTONE_BRICKS_KEY, makeDripstoneSettings());
@@ -628,26 +613,12 @@ public final class ModBlocks {
             = registerSlab(ModBlockIds.POLISHED_DRIPSTONE_SLAB_KEY, makeDripstoneSettings());
     public static final Block POLISHED_DRIPSTONE_WALL = registerWall(ModBlockIds.POLISHED_DRIPSTONE_WALL_KEY,
             makeDripstoneSettings());
-    public static final Block POLISHED_CALCITE
-            = registerSimple(ModBlockIds.POLISHED_CALCITE_KEY, makeCalciteSettings());
-    public static final Block POLISHED_CALCITE_STAIRS = registerStairs(ModBlockIds.POLISHED_CALCITE_STAIRS_KEY,
-            makeCalciteSettings(), POLISHED_CALCITE);
-    public static final Block POLISHED_CALCITE_SLAB = registerSlab(ModBlockIds.POLISHED_CALCITE_SLAB_KEY,
-            makeCalciteSettings());
-    public static final Block POLISHED_CALCITE_WALL = registerWall(ModBlockIds.POLISHED_CALCITE_WALL_KEY,
-            makeCalciteSettings());
     public static final Block DRIPSTONE_STAIRS = registerStairs(ModBlockIds.DRIPSTONE_STAIRS_KEY,
             makeDripstoneSettings(), Blocks.DRIPSTONE_BLOCK);
     public static final Block DRIPSTONE_SLAB = registerSlab(ModBlockIds.DRIPSTONE_SLAB_KEY,
             makeDripstoneSettings());
     public static final Block DRIPSTONE_WALL
             = registerWall(ModBlockIds.DRIPSTONE_WALL_KEY, makeDripstoneSettings());
-    public static final Block CALCITE_STAIRS
-            = registerStairs(ModBlockIds.CALCITE_STAIRS_KEY, makeCalciteSettings(), Blocks.CALCITE);
-    public static final Block CALCITE_SLAB
-            = registerSlab(ModBlockIds.CALCITE_SLAB_KEY, makeCalciteSettings());
-    public static final Block CALCITE_WALL
-            = registerWall(ModBlockIds.CALCITE_WALL_KEY, makeCalciteSettings());
     public static final Block BAMBOO_PLANTER_BOX = registerPlanterBox(ModBlockIds.BAMBOO_PLANTER_BOX_KEY,
             Blocks.BAMBOO_PLANKS.defaultMapColor(), BlockSoundSets.BAMBOO_WOOD);
     public static final Block POTTED_CATTAIL

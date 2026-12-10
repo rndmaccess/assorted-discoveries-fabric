@@ -7,6 +7,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.ColorCollection;
 import rndm_access.assorteddiscoveries.AssortedDiscoveries;
+import rndm_access.assorteddiscoveries.block.SheepPlushieColorCollection;
 
 public final class ModBlockIds {
     public static final BlockItemId BAT_PLUSHIE_KEY = create("bat_plushie");
@@ -157,10 +158,6 @@ public final class ModBlockIds {
     public static final BlockItemId CHERRY_ROPE_LADDER_KEY = create("cherry_rope_ladder");
     public static final BlockItemId PALE_OAK_ROPE_LADDER_KEY = create("pale_oak_rope_ladder");
     public static final BlockItemId IRON_LADDER_KEY = create("iron_ladder");
-    public static final BlockItemId SNOW_BRICKS_KEY = create("snow_bricks");
-    public static final BlockItemId SNOW_BRICK_STAIRS_KEY = create("snow_brick_stairs");
-    public static final BlockItemId SNOW_BRICK_SLAB_KEY = create("snow_brick_slab");
-    public static final BlockItemId SNOW_BRICK_WALL_KEY = create("snow_brick_wall");
     public static final BlockItemId PACKED_SNOW_KEY = create("packed_snow");
     public static final BlockItemId PACKED_SNOW_STAIRS_KEY = create("packed_snow_stairs");
     public static final BlockItemId PACKED_SNOW_SLAB_KEY = create("packed_snow_slab");
@@ -348,27 +345,26 @@ public final class ModBlockIds {
     public static final BlockItemId QUARTZ_TILE_STAIRS_KEY = create("quartz_tile_stairs");
     public static final BlockItemId QUARTZ_TILE_SLAB_KEY = create("quartz_tile_slab");
     public static final BlockItemId QUARTZ_TILE_WALL_KEY = create("quartz_tile_wall");
-    public static final BlockItemId CALCITE_BRICKS_KEY = create("calcite_bricks");
-    public static final BlockItemId CALCITE_BRICK_STAIRS_KEY = create("calcite_brick_stairs");
-    public static final BlockItemId CALCITE_BRICK_SLAB_KEY = create("calcite_brick_slab");
-    public static final BlockItemId CALCITE_BRICK_WALL_KEY = create("calcite_brick_wall");
-    public static final BlockItemId MOSSY_CALCITE_BRICKS_KEY = create("mossy_calcite_bricks");
-    public static final BlockItemId MOSSY_CALCITE_BRICK_STAIRS_KEY
-            = create("mossy_calcite_brick_stairs");
-    public static final BlockItemId MOSSY_CALCITE_BRICK_SLAB_KEY
-            = create("mossy_calcite_brick_slab");
-    public static final BlockItemId MOSSY_CALCITE_BRICK_WALL_KEY
-            = create("mossy_calcite_brick_wall");
-    public static final BlockItemId CRACKED_CALCITE_BRICKS_KEY
-            = create("cracked_calcite_bricks");
-    public static final BlockItemId CRACKED_CALCITE_BRICK_STAIRS_KEY
-            = create("cracked_calcite_brick_stairs");
-    public static final BlockItemId CRACKED_CALCITE_BRICK_SLAB_KEY
-            = create("cracked_calcite_brick_slab");
-    public static final BlockItemId CRACKED_CALCITE_BRICK_WALL_KEY
-            = create("cracked_calcite_brick_wall");
+
+    public static final BlockItemId MOSSY_POLISHED_CALCITE_BRICKS_KEY
+            = create("mossy_polished_calcite_bricks");
+    public static final BlockItemId MOSSY_POLISHED_CALCITE_BRICK_STAIRS_KEY
+            = create("mossy_polished_calcite_brick_stairs");
+    public static final BlockItemId MOSSY_POLISHED_CALCITE_BRICK_SLAB_KEY
+            = create("mossy_polished_calcite_brick_slab");
+    public static final BlockItemId MOSSY_POLISHED_CALCITE_BRICK_WALL_KEY
+            = create("mossy_polished_calcite_brick_wall");
+    public static final BlockItemId CRACKED_POLISHED_CALCITE_BRICKS_KEY
+            = create("cracked_polished_calcite_bricks");
+    public static final BlockItemId CRACKED_POLISHED_CALCITE_BRICK_STAIRS_KEY
+            = create("cracked_polished_calcite_brick_stairs");
+    public static final BlockItemId CRACKED_POLISHED_CALCITE_BRICK_SLAB_KEY
+            = create("cracked_polished_calcite_brick_slab");
+    public static final BlockItemId CRACKED_POLISHED_CALCITE_BRICK_WALL_KEY
+            = create("cracked_polished_calcite_brick_wall");
     public static final BlockItemId CHISELED_CALCITE_BRICKS_KEY
-            = create("chiseled_calcite_bricks");
+            = create("chiseled_polished_calcite_bricks");
+
     public static final BlockItemId DRIPSTONE_BRICKS_KEY = create("dripstone_bricks");
     public static final BlockItemId DRIPSTONE_BRICK_STAIRS_KEY = create("dripstone_brick_stairs");
     public static final BlockItemId DRIPSTONE_BRICK_SLAB_KEY = create("dripstone_brick_slab");
@@ -404,17 +400,9 @@ public final class ModBlockIds {
             = create("polished_dripstone_slab");
     public static final BlockItemId POLISHED_DRIPSTONE_WALL_KEY
             = create("polished_dripstone_wall");
-    public static final BlockItemId POLISHED_CALCITE_KEY = create("polished_calcite");
-    public static final BlockItemId POLISHED_CALCITE_STAIRS_KEY
-            = create("polished_calcite_stairs");
-    public static final BlockItemId POLISHED_CALCITE_SLAB_KEY = create("polished_calcite_slab");
-    public static final BlockItemId POLISHED_CALCITE_WALL_KEY = create("polished_calcite_wall");
     public static final BlockItemId DRIPSTONE_STAIRS_KEY = create("dripstone_stairs");
     public static final BlockItemId DRIPSTONE_SLAB_KEY = create("dripstone_slab");
     public static final BlockItemId DRIPSTONE_WALL_KEY = create("dripstone_wall");
-    public static final BlockItemId CALCITE_STAIRS_KEY = create("calcite_stairs");
-    public static final BlockItemId CALCITE_SLAB_KEY = create("calcite_slab");
-    public static final BlockItemId CALCITE_WALL_KEY = create("calcite_wall");
     public static final BlockItemId BAMBOO_PLANTER_BOX_KEY = create("bamboo_planter_box");
     public static final ResourceKey<Block> POTTED_CATTAIL_KEY = createBlockId("potted_cattail");
     public static final BlockItemId STONE_WALL_KEY = create("stone_wall");
@@ -459,7 +447,7 @@ public final class ModBlockIds {
     public static final BlockItemId POPLAR_WALL_KEY = create("poplar_wall");
     public static final BlockItemId STRIPPED_POPLAR_WALL_KEY = create("stripped_poplar_wall");
     public static final ColorCollection<BlockItemId> DYED_LANTERN_KEYS = createSimpleColored("lantern");
-    public static final ColorCollection<BlockItemId> DYED_SHEEP_KEYS = createSimpleColored("sheep_plushie");
+    public static final SheepPlushieColorCollection<BlockItemId> DYED_SHEEP_KEYS = createSheepPlushieColored();
     public static final BlockItemId DRIPSTONE_TILES_KEY = create("dripstone_tiles");
     public static final BlockItemId DRIPSTONE_TILE_SLAB_KEY = create("dripstone_tile_slab");
     public static final BlockItemId DRIPSTONE_TILE_STAIRS_KEY = create("dripstone_tile_stairs");
@@ -494,5 +482,9 @@ public final class ModBlockIds {
 
     private static ColorCollection<BlockItemId> createSimpleColored(final String baseName) {
         return ColorCollection.prefixWithColor(ColorCollection.create(baseName)).map(ModBlockIds::create);
+    }
+
+    private static SheepPlushieColorCollection<BlockItemId> createSheepPlushieColored() {
+        return SheepPlushieColorCollection.prefixWithColor(SheepPlushieColorCollection.create("sheep_plushie")).map(ModBlockIds::create);
     }
 }

@@ -66,16 +66,11 @@ public class AssortedDiscoveries implements ModInitializer {
         AssortedDiscoveries.registerConfigEvents();
         ModResourceConditionTypes.register();
 
-        Registry.register(
-                BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE,
-                Identifier.fromNamespaceAndPath(MOD_ID, "end_bone_meal"),
-                EndBoneMealDispenserBehavior.CODEC
-        );
-
         // General Registries
         ModParticleTypes.register();
         ModBlocks.register();
         ModItems.register();
+        AssortedDiscoveries.registerDispenserBehaviorTypes();
         AssortedDiscoveries.modifyCreativeTabs();
         ModBlockEntityTypes.register();
         ModSoundEvents.register();
@@ -95,6 +90,14 @@ public class AssortedDiscoveries implements ModInitializer {
 
     public static Identifier makeModId(String path) {
         return Identifier.fromNamespaceAndPath(MOD_ID, path);
+    }
+
+    private static void registerDispenserBehaviorTypes() {
+        Registry.register(
+                BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE,
+                Identifier.fromNamespaceAndPath(MOD_ID, "end_bone_meal"),
+                EndBoneMealDispenserBehavior.CODEC
+        );
     }
 
     private static void registerStrippableWoodenWalls() {
@@ -738,39 +741,22 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModBlocks.STONE_WALL.asItem());
             }
 
-            if (ModConfig.ENABLE_CALCITE_BLOCKS.getActiveValue()) {
-                entries.accept(ModBlocks.CALCITE_STAIRS.asItem());
-                entries.accept(ModBlocks.CALCITE_SLAB.asItem());
-                entries.accept(ModBlocks.CALCITE_WALL.asItem());
-            }
-
-            if (ModConfig.ENABLE_POLISHED_CALCITE.getActiveValue()) {
-                entries.accept(ModBlocks.POLISHED_CALCITE.asItem());
-                entries.accept(ModBlocks.POLISHED_CALCITE_STAIRS.asItem());
-                entries.accept(ModBlocks.POLISHED_CALCITE_SLAB.asItem());
-                entries.accept(ModBlocks.POLISHED_CALCITE_WALL.asItem());
-            }
-
             if (ModConfig.ENABLE_CALCITE_BRICKS.getActiveValue()) {
-                entries.accept(ModBlocks.CALCITE_BRICKS.asItem());
-                entries.accept(ModBlocks.CALCITE_BRICK_STAIRS.asItem());
-                entries.accept(ModBlocks.CALCITE_BRICK_SLAB.asItem());
-                entries.accept(ModBlocks.CALCITE_BRICK_WALL.asItem());
-                entries.accept(ModBlocks.CHISELED_CALCITE_BRICKS.asItem());
+                entries.accept(ModBlocks.CHISELED_POLISHED_CALCITE_BRICKS.asItem());
             }
 
             if (ModConfig.ENABLE_CRACKED_CALCITE_BRICKS.getActiveValue() && ModConfig.ENABLE_CALCITE_BRICKS.getActiveValue()) {
-                entries.accept(ModBlocks.CRACKED_CALCITE_BRICKS.asItem());
-                entries.accept(ModBlocks.CRACKED_CALCITE_BRICK_STAIRS.asItem());
-                entries.accept(ModBlocks.CRACKED_CALCITE_BRICK_SLAB.asItem());
-                entries.accept(ModBlocks.CRACKED_CALCITE_BRICK_WALL.asItem());
+                entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICKS.asItem());
+                entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICK_STAIRS.asItem());
+                entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICK_SLAB.asItem());
+                entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICK_WALL.asItem());
             }
 
             if (ModConfig.ENABLE_MOSSY_CALCITE_BRICKS.getActiveValue() && ModConfig.ENABLE_CALCITE_BRICKS.getActiveValue()) {
-                entries.accept(ModBlocks.MOSSY_CALCITE_BRICKS.asItem());
-                entries.accept(ModBlocks.MOSSY_CALCITE_BRICK_STAIRS.asItem());
-                entries.accept(ModBlocks.MOSSY_CALCITE_BRICK_SLAB.asItem());
-                entries.accept(ModBlocks.MOSSY_CALCITE_BRICK_WALL.asItem());
+                entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICKS.asItem());
+                entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICK_STAIRS.asItem());
+                entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICK_SLAB.asItem());
+                entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICK_WALL.asItem());
             }
 
             if (ModConfig.ENABLE_DRIPSTONE_BLOCKS.getActiveValue()) {
@@ -834,13 +820,6 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModBlocks.MOSSY_DRIPSTONE_TILE_STAIRS.asItem());
                 entries.accept(ModBlocks.MOSSY_DRIPSTONE_TILE_SLAB.asItem());
                 entries.accept(ModBlocks.MOSSY_DRIPSTONE_TILE_WALL.asItem());
-            }
-
-            if (ModConfig.ENABLE_SNOW_BRICKS.getActiveValue()) {
-                entries.accept(ModBlocks.SNOW_BRICKS.asItem());
-                entries.accept(ModBlocks.SNOW_BRICK_STAIRS.asItem());
-                entries.accept(ModBlocks.SNOW_BRICK_SLAB.asItem());
-                entries.accept(ModBlocks.SNOW_BRICK_WALL.asItem());
             }
 
             if (ModConfig.ENABLE_PACKED_SNOW.getActiveValue()) {

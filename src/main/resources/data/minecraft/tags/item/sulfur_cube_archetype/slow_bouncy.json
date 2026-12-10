@@ -25,11 +25,9 @@
     "assorted-discoveries:stone_tiles",
     "assorted-discoveries:cracked_stone_tiles",
     "assorted-discoveries:mossy_stone_tiles",
-    "assorted-discoveries:polished_calcite",
-    "assorted-discoveries:calcite_bricks",
-    "assorted-discoveries:chiseled_calcite_bricks",
-    "assorted-discoveries:cracked_calcite_bricks",
-    "assorted-discoveries:mossy_calcite_bricks",
+    "assorted-discoveries:chiseled_polished_calcite_bricks",
+    "assorted-discoveries:cracked_polished_calcite_bricks",
+    "assorted-discoveries:mossy_polished_calcite_bricks",
     "assorted-discoveries:blood_kelp_lantern"
   ]
 }

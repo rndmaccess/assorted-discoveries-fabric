@@ -59,7 +59,6 @@ public class AssortedDiscoveries implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        migrateBlocksAndItems();
 
         // Config
         // We start parsing the config file here so we don't accidentally
@@ -79,6 +78,7 @@ public class AssortedDiscoveries implements ModInitializer {
         AssortedDiscoveries.modifyLootTables();
         AssortedDiscoveries.registerVillagerInteractions();
         AssortedDiscoveries.registerStrippableWoodenWalls();
+        AssortedDiscoveries.migrateBlocksAndItems();
 
         // World Generation Registries
         ModFeatureTypes.register();

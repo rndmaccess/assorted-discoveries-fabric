@@ -3,7 +3,6 @@ package rndm_access.assorteddiscoveries.block;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
@@ -130,7 +129,7 @@ public class BloodKelpBlock extends GrowingPlantHeadBlock implements LiquidBlock
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext ctx) {
         FluidState fluidState = ctx.getLevel().getFluidState(ctx.getClickedPos());
-        return fluidState.is(FluidTags.WATER) && fluidState.getAmount() == 8 ? super.getStateForPlacement(ctx) : null;
+        return fluidState.is(Fluids.WATER) && fluidState.isFull() ? super.getStateForPlacement(ctx) : null;
     }
 
     @Override

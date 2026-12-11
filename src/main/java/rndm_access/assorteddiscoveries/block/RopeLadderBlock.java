@@ -2,7 +2,6 @@ package rndm_access.assorteddiscoveries.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
@@ -142,6 +141,6 @@ public class RopeLadderBlock extends LadderBlock {
     }
 
     private boolean isWaterSource(FluidState fluidState) {
-        return fluidState.is(FluidTags.WATER) && fluidState.isSource();
+        return fluidState.is(Fluids.WATER) && fluidState.isSource();
     }
 }

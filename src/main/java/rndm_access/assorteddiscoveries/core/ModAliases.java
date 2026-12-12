@@ -8,9 +8,10 @@ public class ModAliases {
     private static final String OLD_MOD_ID = "assorted-discoveries";
 
     /**
-     * This method helps update the old mod id to the new mod id
-     * and helps replace removed blocks with vanilla ones.
-     * They are listed manually so new blocks that are added are not included.
+     * Registers registry aliases from {@code assorted-discoveries} to the new mod's ID
+     * and redirects removed blocks to vanilla equivalents.
+     *
+     * <p>Entries are listed manually so newly added blocks do not get legacy aliases.</p>
      */
     public static void register() {
         aliasModBlock("brown_sheep_plushie");

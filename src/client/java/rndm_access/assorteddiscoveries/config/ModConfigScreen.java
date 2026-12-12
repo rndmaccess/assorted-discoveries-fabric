@@ -135,23 +135,16 @@ public class ModConfigScreen {
                 categoryKey, enableStoneTiles);
         screenCategory.addEntry(configEntry);
         configEntry = makeBoolEntry(true, entryBuilder,
-                ModConfig.ENABLE_CRACKED_STONE_BRICK_BLOCKS, categoryKey);
+                ModConfig.ENABLE_CRACKED_STONE_BRICK_VARIANTS, categoryKey);
         screenCategory.addEntry(configEntry);
         configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_STONE_WALLS, categoryKey);
         screenCategory.addEntry(configEntry);
-        configEntry = makeBoolEntry(true, entryBuilder, ModConfig.ENABLE_CALCITE_BLOCKS, categoryKey);
+        BooleanListEntry enableChiseledPolishedCalciteBricksEntry = makeBoolEntry(true, entryBuilder,
+                ModConfig.ENABLE_CHISELED_POLISHED_CALCITE_BRICKS, categoryKey);
+        screenCategory.addEntry(enableChiseledPolishedCalciteBricksEntry);
+        configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_CRACKED_POLISHED_CALCITE_BRICKS, categoryKey);
         screenCategory.addEntry(configEntry);
-        configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_POLISHED_CALCITE, categoryKey);
-        screenCategory.addEntry(configEntry);
-
-        BooleanListEntry enableCalciteBricksEntry = makeBoolEntry(true, entryBuilder,
-                ModConfig.ENABLE_CALCITE_BRICKS, categoryKey);
-        screenCategory.addEntry(enableCalciteBricksEntry);
-        configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_CRACKED_CALCITE_BRICKS, categoryKey,
-                enableCalciteBricksEntry);
-        screenCategory.addEntry(configEntry);
-        configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_MOSSY_CALCITE_BRICKS, categoryKey,
-                enableCalciteBricksEntry);
+        configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_MOSSY_POLISHED_CALCITE_BRICKS, categoryKey);
         screenCategory.addEntry(configEntry);
         configEntry = makeBoolEntry(true, entryBuilder, ModConfig.ENABLE_DRIPSTONE_BLOCKS, categoryKey);
         screenCategory.addEntry(configEntry);

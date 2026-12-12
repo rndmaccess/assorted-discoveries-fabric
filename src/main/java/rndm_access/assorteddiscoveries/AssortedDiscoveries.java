@@ -59,7 +59,6 @@ public class AssortedDiscoveries implements ModInitializer {
 
     @Override
     public void onInitialize() {
-
         // Config
         // We start parsing the config file here so we don't accidentally
         // create backups if there is a dependency problem
@@ -78,7 +77,7 @@ public class AssortedDiscoveries implements ModInitializer {
         AssortedDiscoveries.modifyLootTables();
         AssortedDiscoveries.registerVillagerInteractions();
         AssortedDiscoveries.registerStrippableWoodenWalls();
-        AssortedDiscoveries.addAliases();
+        ModAliases.register();
 
         // World Generation Registries
         ModFeatureTypes.register();
@@ -88,81 +87,6 @@ public class AssortedDiscoveries implements ModInitializer {
         LandPathTypeRegistry.register(ModBlocks.CINDERSNAP_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
         LandPathTypeRegistry.register(ModBlocks.FROSTBITE_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
         LandPathTypeRegistry.register(ModBlocks.WITCHS_CRADLE, PathType.DAMAGING, PathType.DAMAGING);
-    }
-
-    private static void addAliases() {
-        String oldId = "assorted-discoveries";
-
-        // Migrate blocks when possible
-        for (Identifier id : BuiltInRegistries.BLOCK.keySet()) {
-            if (id.getNamespace().equals(MOD_ID)) {
-                BuiltInRegistries.BLOCK.addAlias(
-                        Identifier.fromNamespaceAndPath(oldId, id.getPath()),
-                        id
-                );
-            }
-        }
-
-        // Migrate items when possible
-        for (Identifier id : BuiltInRegistries.ITEM.keySet()) {
-            if (id.getNamespace().equals(MOD_ID)) {
-                BuiltInRegistries.ITEM.addAlias(
-                        Identifier.fromNamespaceAndPath(oldId, id.getPath()),
-                        id
-                );
-            }
-        }
-
-        aliasToVanilla("calcite_slab");
-        aliasToVanilla("calcite_stairs");
-        aliasToVanilla("calcite_wall");
-        aliasToVanilla("calcite_bricks", "polished_calcite_bricks");
-        aliasToVanilla("calcite_brick_slab", "polished_calcite_brick_slab");
-        aliasToVanilla("calcite_brick_stairs", "polished_calcite_brick_stairs");
-        aliasToVanilla("calcite_brick_wall", "polished_calcite_brick_wall");
-        aliasToVanilla("polished_calcite");
-        aliasToVanilla("polished_calcite_slab");
-        aliasToVanilla("polished_calcite_stairs");
-        aliasToVanilla("polished_calcite_wall");
-        aliasToVanilla("snow_bricks");
-        aliasToVanilla("snow_brick_slab");
-        aliasToVanilla("snow_brick_stairs");
-        aliasToVanilla("snow_brick_wall");
-
-        aliasModEntry("mossy_calcite_bricks", "mossy_polished_calcite_bricks");
-        aliasModEntry("mossy_calcite_brick_slab", "mossy_polished_calcite_brick_slab");
-        aliasModEntry("mossy_calcite_brick_stairs", "mossy_polished_calcite_brick_stairs");
-        aliasModEntry("mossy_calcite_brick_wall", "mossy_polished_calcite_brick_wall");
-        aliasModEntry("cracked_calcite_bricks", "cracked_polished_calcite_bricks");
-        aliasModEntry("cracked_calcite_brick_slab", "cracked_polished_calcite_brick_slab");
-        aliasModEntry("cracked_calcite_brick_stairs", "cracked_polished_calcite_brick_stairs");
-        aliasModEntry("cracked_calcite_brick_wall", "cracked_polished_calcite_brick_wall");
-        aliasModEntry("chiseled_calcite_bricks", "chiseled_polished_calcite_bricks");
-
-        BuiltInRegistries.BLOCK_ENTITY_TYPE.addAlias(Identifier.fromNamespaceAndPath(oldId, "dyed_campfire"),
-                Identifier.fromNamespaceAndPath(MOD_ID, "dyed_campfire"));
-    }
-
-    private static void aliasToVanilla(String path) {
-        aliasToVanilla(path, path);
-    }
-
-    private static void aliasToVanilla(String oldPath, String vanillaPath) {
-        String oldModId = "assorted-discoveries";
-
-        Identifier oldId = Identifier.fromNamespaceAndPath(oldModId, oldPath);
-        Identifier newId = Identifier.withDefaultNamespace(vanillaPath);
-        BuiltInRegistries.BLOCK.addAlias(oldId, newId);
-        BuiltInRegistries.ITEM.addAlias(oldId, newId);
-    }
-
-    private static void aliasModEntry(String oldPath, String newPath) {
-        String oldModId = "assorted-discoveries";
-
-        Identifier oldId = Identifier.fromNamespaceAndPath(oldModId, oldPath);
-        Identifier newId = Identifier.fromNamespaceAndPath(MOD_ID, newPath);
-        BuiltInRegistries.BLOCK.addAlias(oldId, newId);
-        BuiltInRegistries.ITEM.addAlias(oldId, newId);
     }
 
     public static Identifier makeModId(String path) {
@@ -808,7 +732,7 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModBlocks.MOSSY_STONE_TILE_WALL.asItem());
             }
 
-            if (ModConfig.ENABLE_CRACKED_STONE_BRICK_BLOCKS.getActiveValue()) {
+            if (ModConfig.ENABLE_CRACKED_STONE_BRICK_VARIANTS.getActiveValue()) {
                 entries.accept(ModBlocks.CRACKED_STONE_BRICK_STAIRS.asItem());
                 entries.accept(ModBlocks.CRACKED_STONE_BRICK_SLAB.asItem());
                 entries.accept(ModBlocks.CRACKED_STONE_BRICK_WALL.asItem());
@@ -818,18 +742,18 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModBlocks.STONE_WALL.asItem());
             }
 
-            if (ModConfig.ENABLE_CALCITE_BRICKS.getActiveValue()) {
+            if (ModConfig.ENABLE_CHISELED_POLISHED_CALCITE_BRICKS.getActiveValue()) {
                 entries.accept(ModBlocks.CHISELED_POLISHED_CALCITE_BRICKS.asItem());
             }
 
-            if (ModConfig.ENABLE_CRACKED_CALCITE_BRICKS.getActiveValue() && ModConfig.ENABLE_CALCITE_BRICKS.getActiveValue()) {
+            if (ModConfig.ENABLE_CRACKED_POLISHED_CALCITE_BRICKS.getActiveValue()) {
                 entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICKS.asItem());
                 entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICK_STAIRS.asItem());
                 entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICK_SLAB.asItem());
                 entries.accept(ModBlocks.CRACKED_POLISHED_CALCITE_BRICK_WALL.asItem());
             }
 
-            if (ModConfig.ENABLE_MOSSY_CALCITE_BRICKS.getActiveValue() && ModConfig.ENABLE_CALCITE_BRICKS.getActiveValue()) {
+            if (ModConfig.ENABLE_MOSSY_POLISHED_CALCITE_BRICKS.getActiveValue()) {
                 entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICKS.asItem());
                 entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICK_STAIRS.asItem());
                 entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICK_SLAB.asItem());

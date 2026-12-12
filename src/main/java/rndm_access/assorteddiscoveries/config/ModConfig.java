@@ -5,8 +5,10 @@ import rndm_access.assorteddiscoveries.AssortedDiscoveries;
 import rndm_access.assorteddiscoveries.config.json.*;
 import rndm_access.assorteddiscoveries.config.json.json_objects.*;
 
+import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
 
 /**
  * Config data available:<br>
@@ -50,13 +52,11 @@ public class ModConfig {
     public static final BooleanJsonConfigEntry ENABLE_STONE_TILES;
     public static final BooleanJsonConfigEntry ENABLE_CRACKED_STONE_TILES;
     public static final BooleanJsonConfigEntry ENABLE_MOSSY_STONE_TILES;
-    public static final BooleanJsonConfigEntry ENABLE_CRACKED_STONE_BRICK_BLOCKS;
+    public static final BooleanJsonConfigEntry ENABLE_CRACKED_STONE_BRICK_VARIANTS;
     public static final BooleanJsonConfigEntry ENABLE_STONE_WALLS;
-    public static final BooleanJsonConfigEntry ENABLE_CALCITE_BLOCKS;
-    public static final BooleanJsonConfigEntry ENABLE_POLISHED_CALCITE;
-    public static final BooleanJsonConfigEntry ENABLE_CALCITE_BRICKS;
-    public static final BooleanJsonConfigEntry ENABLE_CRACKED_CALCITE_BRICKS;
-    public static final BooleanJsonConfigEntry ENABLE_MOSSY_CALCITE_BRICKS;
+    public static final BooleanJsonConfigEntry ENABLE_CHISELED_POLISHED_CALCITE_BRICKS;
+    public static final BooleanJsonConfigEntry ENABLE_CRACKED_POLISHED_CALCITE_BRICKS;
+    public static final BooleanJsonConfigEntry ENABLE_MOSSY_POLISHED_CALCITE_BRICKS;
     public static final BooleanJsonConfigEntry ENABLE_DRIPSTONE_BLOCKS;
     public static final BooleanJsonConfigEntry ENABLE_POLISHED_DRIPSTONE;
     public static final BooleanJsonConfigEntry ENABLE_DRIPSTONE_BRICKS;
@@ -135,6 +135,8 @@ public class ModConfig {
     public static final BooleanJsonConfigEntry ENABLE_ENDER_PLANTS;
 
     public static void updateFromFile() {
+        migrateConfigName();
+
         Path configPath = FabricLoader.getInstance().getConfigDir().resolve(AssortedDiscoveries.MOD_ID + ".json5");
 
         if (!Files.exists(configPath)) {
@@ -142,6 +144,22 @@ public class ModConfig {
             return;
         }
         CONFIG_MANAGER.loadFromFile();
+    }
+
+    private static void migrateConfigName() {
+        Path oldPath = FabricLoader.getInstance().getConfigDir().resolve("assorted-discoveries.json5");
+
+        if (!Files.exists(oldPath)) {
+            return;
+        }
+
+        Path newPath = FabricLoader.getInstance().getConfigDir().resolve("assorteddiscoveries.json5");
+
+        try {
+            Files.move(oldPath, newPath, StandardCopyOption.REPLACE_EXISTING);
+        } catch (IOException e) {
+            throw new RuntimeException("The config could not renamed.", e);
+        }
     }
 
     static {
@@ -200,22 +218,20 @@ public class ModConfig {
         ));
         ENABLE_CRACKED_STONE_TILES = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_cracked_stone_tiles"));
         ENABLE_MOSSY_STONE_TILES = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_mossy_stone_tiles"));
-        ENABLE_CRACKED_STONE_BRICK_BLOCKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_cracked_stone_brick_blocks",
+        ENABLE_CRACKED_STONE_BRICK_VARIANTS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
+                "enable_cracked_stone_brick_variants",
                 "Toggle cracked stone brick stairs, slabs, and walls"
         ));
         ENABLE_STONE_WALLS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_stone_walls"));
-        ENABLE_CALCITE_BLOCKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_calcite_blocks",
-                "Toggle calcite stairs, slabs, and walls"
-        ));
-        ENABLE_POLISHED_CALCITE = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_polished_calcite"));
-        ENABLE_CALCITE_BRICKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_calcite_bricks",
-                "Toggle all calcite bricks (normal, cracked, mossy)"
-        ));
-        ENABLE_CRACKED_CALCITE_BRICKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_cracked_calcite_bricks"));
-        ENABLE_MOSSY_CALCITE_BRICKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_mossy_calcite_bricks"));
+        ENABLE_CHISELED_POLISHED_CALCITE_BRICKS = buildingBlocksCategory.addEntry(
+                new BooleanJsonConfigEntry("enable_chiseled_polished_calcite_bricks")
+        );
+        ENABLE_CRACKED_POLISHED_CALCITE_BRICKS = buildingBlocksCategory.addEntry(
+                new BooleanJsonConfigEntry("enable_cracked_polished_calcite_bricks")
+        );
+        ENABLE_MOSSY_POLISHED_CALCITE_BRICKS = buildingBlocksCategory.addEntry(
+                new BooleanJsonConfigEntry("enable_mossy_polished_calcite_bricks")
+        );
         ENABLE_DRIPSTONE_BLOCKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
                 "enable_dripstone_blocks",
                 "Toggle dripstone stairs, slabs, and walls"

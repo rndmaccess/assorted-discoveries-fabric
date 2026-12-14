@@ -16,6 +16,7 @@ import java.util.*;
 public class JsonConfigManager {
     private final JsonConfig config;
     private boolean hasError;
+    private final Map<String, String> aliases = new HashMap<>();
 
     public JsonConfigManager(String name) {
         this.config = new JsonConfig(name);
@@ -32,6 +33,17 @@ public class JsonConfigManager {
                 entry.restoreLocalValue();
             }
         }
+    }
+
+    /**
+     * Registers an alias to migrate a legacy config entry name to its current name.
+     * If an alias for {@code oldEntry} already exists, it will be overwritten.
+     *
+     * @param oldEntry the legacy config key to migrate from
+     * @param newEntry the current config key to migrate to
+     */
+    public void addAlias(String oldEntry, String newEntry) {
+        aliases.put(oldEntry, newEntry);
     }
 
     public void applyServerSync(Map<String, Boolean> configMap) {
@@ -146,8 +158,15 @@ public class JsonConfigManager {
 
             for (Map.Entry<String, Boolean> loadedEntry : loadedEntries.entrySet()) {
                 String entryKey = loadedEntry.getKey();
-                JsonConfigEntry<?> entry = category.getEntry(entryKey);
                 Boolean value = loadedEntries.get(entryKey);
+                String aliasKey = aliases.get(entryKey);
+
+                // If this entry was renamed we remap the entry to the new key.
+                if (aliasKey != null) {
+                    AssortedDiscoveries.LOGGER.info("Migrating config entry: {} to {}", entryKey, aliasKey);
+                    entryKey = aliasKey;
+                }
+                JsonConfigEntry<?> entry = category.getEntry(entryKey);
 
                 // Protect against null values when updating the entries.
                 if (value == null) {
@@ -157,7 +176,7 @@ public class JsonConfigManager {
                 if (entry instanceof BooleanJsonConfigEntry booleanEntry) {
                     booleanEntry.setLocalValue(value);
                 } else {
-                    AssortedDiscoveries.LOGGER.warn("Skipping unknown entry: {}", entryKey);
+                    AssortedDiscoveries.LOGGER.warn("Skipping unknown config entry: {}", entryKey);
                 }
             }
         }
@@ -172,13 +191,9 @@ public class JsonConfigManager {
             this.save(tempPath);
 
             if (Files.exists(baseConfigPath)) {
-                int i = 1;
-                Path backupPath = baseConfigPath.resolveSibling(configName + "-" + i + ".json5.bak");
-                while (Files.exists(backupPath)) {
-                    i++;
-                    backupPath = baseConfigPath.resolveSibling(configName + "-" + i + ".json5.bak");
-                }
-                // Replace existing is used here to prevent potential race conditions.
+                Path backupPath = baseConfigPath.resolveSibling(configName + ".json5.bak");
+
+                // We replace the existing config backup if there is already one.
                 Files.move(baseConfigPath, backupPath, StandardCopyOption.REPLACE_EXISTING);
             }
 

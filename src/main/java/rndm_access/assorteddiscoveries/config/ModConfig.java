@@ -147,15 +147,21 @@ public class ModConfig {
     }
 
     private static void migrateConfigName() {
-        Path oldPath = FabricLoader.getInstance().getConfigDir().resolve("assorted-discoveries.json5");
+        Path configDir = FabricLoader.getInstance().getConfigDir();
+
+        String oldConfigName = "assorted-discoveries";
+        String oldFileName = oldConfigName + ".json5";
+        Path oldPath = configDir.resolve(oldFileName);
 
         if (!Files.exists(oldPath)) {
             return;
         }
 
-        Path newPath = FabricLoader.getInstance().getConfigDir().resolve("assorteddiscoveries.json5");
+        String newFileName = AssortedDiscoveries.MOD_ID + ".json5";
+        Path newPath = configDir.resolve(newFileName);
 
         try {
+            AssortedDiscoveries.LOGGER.info("Migrating config entry: {} to {}", oldConfigName, AssortedDiscoveries.MOD_ID);
             Files.move(oldPath, newPath, StandardCopyOption.REPLACE_EXISTING);
         } catch (IOException e) {
             throw new RuntimeException("The config could not renamed.", e);
@@ -362,5 +368,7 @@ public class ModConfig {
         modConfig.addGlobalComment("- Enable or disable any config option by toggling the setting between true and false.");
         modConfig.addGlobalComment("- Wiki & Documentation: https://rndmaccess.github.io/assorted-discoveries-wiki/");
         modConfig.addGlobalComment(line);
+
+        CONFIG_MANAGER.addAlias("enable_cracked_stone_brick_blocks", "enable_cracked_stone_brick_variants");
     }
 }

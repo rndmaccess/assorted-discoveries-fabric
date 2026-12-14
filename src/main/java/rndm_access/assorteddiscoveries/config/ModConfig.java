@@ -57,7 +57,7 @@ public class ModConfig {
     public static final BooleanJsonConfigEntry ENABLE_CHISELED_POLISHED_CALCITE_BRICKS;
     public static final BooleanJsonConfigEntry ENABLE_CRACKED_POLISHED_CALCITE_BRICKS;
     public static final BooleanJsonConfigEntry ENABLE_MOSSY_POLISHED_CALCITE_BRICKS;
-    public static final BooleanJsonConfigEntry ENABLE_DRIPSTONE_BLOCKS;
+    public static final BooleanJsonConfigEntry ENABLE_DRIPSTONE_VARIANTS;
     public static final BooleanJsonConfigEntry ENABLE_POLISHED_DRIPSTONE;
     public static final BooleanJsonConfigEntry ENABLE_DRIPSTONE_BRICKS;
     public static final BooleanJsonConfigEntry ENABLE_CRACKED_DRIPSTONE_BRICKS;
@@ -65,7 +65,7 @@ public class ModConfig {
     public static final BooleanJsonConfigEntry ENABLE_DRIPSTONE_TILES;
     public static final BooleanJsonConfigEntry ENABLE_CRACKED_DRIPSTONE_TILES;
     public static final BooleanJsonConfigEntry ENABLE_MOSSY_DRIPSTONE_TILES;
-    public static final BooleanJsonConfigEntry ENABLE_QUARTZ_BRICK_BLOCKS;
+    public static final BooleanJsonConfigEntry ENABLE_QUARTZ_BRICK_VARIANTS;
     public static final BooleanJsonConfigEntry ENABLE_SNOW_BRICKS;
     public static final BooleanJsonConfigEntry ENABLE_PACKED_SNOW;
     public static final BooleanJsonConfigEntry ENABLE_DIRT_SLABS;
@@ -120,6 +120,7 @@ public class ModConfig {
     public static final BooleanJsonConfigEntry ENABLE_HOGLIN_STEW;
     public static final BooleanJsonConfigEntry ENABLE_FORESTS_BOUNTY;
     public static final BooleanJsonConfigEntry ENABLE_PUDDING;
+    public static final BooleanJsonConfigEntry ENABLE_CARAMEL;
     public static final BooleanJsonConfigEntry ENABLE_CARAMEL_APPLE;
     public static final BooleanJsonConfigEntry ENABLE_CINDERSNAP_BERRIES;
     public static final BooleanJsonConfigEntry ENABLE_FROSTBITE_BERRIES;
@@ -199,8 +200,8 @@ public class ModConfig {
         ));
         ENABLE_SMOOTH_SMOKY_QUARTZ = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_smooth_smoky_quartz"));
         ENABLE_SMOKY_QUARTZ_TILES = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_smoky_quartz_tiles"));
-        ENABLE_QUARTZ_BRICK_BLOCKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_quartz_brick_blocks",
+        ENABLE_QUARTZ_BRICK_VARIANTS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
+                "enable_quartz_brick_variants",
                 "Toggle quartz brick stairs, slabs, and walls")
         );
         ENABLE_QUARTZ_TILES = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_quartz_tiles"));
@@ -238,8 +239,8 @@ public class ModConfig {
         ENABLE_MOSSY_POLISHED_CALCITE_BRICKS = buildingBlocksCategory.addEntry(
                 new BooleanJsonConfigEntry("enable_mossy_polished_calcite_bricks")
         );
-        ENABLE_DRIPSTONE_BLOCKS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_dripstone_blocks",
+        ENABLE_DRIPSTONE_VARIANTS = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry(
+                "enable_dripstone_variants",
                 "Toggle dripstone stairs, slabs, and walls"
         ));
         ENABLE_POLISHED_DRIPSTONE = buildingBlocksCategory.addEntry(new BooleanJsonConfigEntry("enable_polished_dripstone"));
@@ -322,10 +323,11 @@ public class ModConfig {
                 "enable_pudding",
                 "Toggle pudding and berry pudding"
         ));
-        ENABLE_CARAMEL_APPLE = foodCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_caramel_apple",
+        ENABLE_CARAMEL = foodCategory.addEntry(new BooleanJsonConfigEntry(
+                "enable_caramel",
                 "Toggle caramel, caramel apples, and caramel blocks"
         ));
+        ENABLE_CARAMEL_APPLE = foodCategory.addEntry(new BooleanJsonConfigEntry("enable_caramel_apple"));
         ENABLE_SWEET_BERRY_PIE = foodCategory.addEntry(new BooleanJsonConfigEntry("enable_sweet_berry_pie"));
         ENABLE_SWEET_BERRY_JUICE = foodCategory.addEntry(new BooleanJsonConfigEntry("enable_sweet_berry_juice"));
         ENABLE_BLUEBERRIES = foodCategory.addEntry(new BooleanJsonConfigEntry(
@@ -370,5 +372,7 @@ public class ModConfig {
         modConfig.addGlobalComment(line);
 
         CONFIG_MANAGER.addAlias("enable_cracked_stone_brick_blocks", "enable_cracked_stone_brick_variants");
+        CONFIG_MANAGER.addAlias("enable_quartz_brick_blocks", "enable_quartz_brick_variants");
+        CONFIG_MANAGER.addAlias("enable_dripstone_blocks", "enable_dripstone_variants");
     }
 }

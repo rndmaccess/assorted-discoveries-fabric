@@ -663,7 +663,7 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModBlocks.SMOKY_QUARTZ_TILE_WALL.asItem());
             }
 
-            if (ModConfig.ENABLE_QUARTZ_BRICK_BLOCKS.getActiveValue()) {
+            if (ModConfig.ENABLE_QUARTZ_BRICK_VARIANTS.getActiveValue()) {
                 entries.accept(ModBlocks.QUARTZ_BRICK_STAIRS.asItem());
                 entries.accept(ModBlocks.QUARTZ_BRICK_SLAB.asItem());
                 entries.accept(ModBlocks.QUARTZ_BRICK_WALL.asItem());
@@ -760,7 +760,7 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModBlocks.MOSSY_POLISHED_CALCITE_BRICK_WALL.asItem());
             }
 
-            if (ModConfig.ENABLE_DRIPSTONE_BLOCKS.getActiveValue()) {
+            if (ModConfig.ENABLE_DRIPSTONE_VARIANTS.getActiveValue()) {
                 entries.accept(ModBlocks.DRIPSTONE_STAIRS.asItem());
                 entries.accept(ModBlocks.DRIPSTONE_SLAB.asItem());
                 entries.accept(ModBlocks.DRIPSTONE_WALL.asItem());
@@ -879,7 +879,8 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModItems.GREEN_ONION);
             }
 
-            if (ModConfig.ENABLE_CARAMEL_APPLE.getActiveValue()) {
+            boolean enableCaramel = ModConfig.ENABLE_CARAMEL.getActiveValue();
+            if (enableCaramel) {
                 entries.accept(ModItems.CARAMEL);
                 entries.accept(ModBlocks.CARAMEL_BLOCK.asItem());
             }
@@ -916,7 +917,7 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModItems.FRIED_EGG);
             }
 
-            if (ModConfig.ENABLE_CARAMEL_APPLE.getActiveValue()) {
+            if (ModConfig.ENABLE_CARAMEL_APPLE.getActiveValue() && enableCaramel) {
                 entries.accept(ModItems.CARAMEL_APPLE);
             }
 

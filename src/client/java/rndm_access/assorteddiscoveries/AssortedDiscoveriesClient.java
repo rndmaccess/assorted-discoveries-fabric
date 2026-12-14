@@ -48,12 +48,12 @@ public class AssortedDiscoveriesClient implements ClientModInitializer {
     private static void addTooltipCallback() {
         Style blueText = Style.EMPTY.withColor(ChatFormatting.BLUE);
         Style purpleText = Style.EMPTY.withColor(ChatFormatting.DARK_PURPLE);
-        Component fire_resist = Component.translatable("tooltip.assorted-discoveries.nether_berry_juice.effect").setStyle(blueText);
-        Component night_vision = Component.translatable("tooltip.assorted-discoveries.witchs_cradle_soup.effect").setStyle(blueText);
-        Component speed = Component.translatable("tooltip.assorted-discoveries.caramel_apple.effect").setStyle(blueText);
+        Component fire_resist = Component.translatable("tooltip." + AssortedDiscoveries.MOD_ID + ".nether_berry_juice.effect").setStyle(blueText);
+        Component night_vision = Component.translatable("tooltip." + AssortedDiscoveries.MOD_ID + ".witchs_cradle_soup.effect").setStyle(blueText);
+        Component speed = Component.translatable("tooltip." + AssortedDiscoveries.MOD_ID + ".caramel_apple.effect").setStyle(blueText);
         Component blank = Component.empty();
-        Component when_applied = Component.translatable("tooltip.assorted-discoveries.caramel_apple.when_consumed").setStyle(purpleText);
-        Component speed_inc = Component.translatable("tooltip.assorted-discoveries.caramel_apple.speed_amount").setStyle(blueText);
+        Component when_applied = Component.translatable("tooltip." + AssortedDiscoveries.MOD_ID + ".caramel_apple.when_consumed").setStyle(purpleText);
+        Component speed_inc = Component.translatable("tooltip." + AssortedDiscoveries.MOD_ID + ".caramel_apple.speed_amount").setStyle(blueText);
 
         ItemTooltipCallback.EVENT.register((itemStack, tooltipContext, tooltipType, lines) -> {
             if (itemStack.is(ModItems.CINDERSNAP_BERRY_JUICE) || itemStack.is(ModItems.FROSTBITE_BERRY_JUICE)) {

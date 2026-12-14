@@ -557,7 +557,7 @@ public final class ModBlocks {
     public static final Block CRACKED_POLISHED_CALCITE_BRICK_WALL = registerWall(ModBlockIds.CRACKED_POLISHED_CALCITE_BRICK_WALL_KEY,
             makeCalciteSettings());
     public static final Block CHISELED_POLISHED_CALCITE_BRICKS
-            = registerPillar(ModBlockIds.CHISELED_CALCITE_BRICKS_KEY, makeCalciteSettings());
+            = registerSimple(ModBlockIds.CHISELED_CALCITE_BRICKS_KEY, makeCalciteSettings());
     public static final Block DRIPSTONE_BRICKS
             = registerSimple(ModBlockIds.DRIPSTONE_BRICKS_KEY, makeDripstoneSettings());
     public static final Block DRIPSTONE_BRICK_STAIRS = registerStairs(ModBlockIds.DRIPSTONE_BRICK_STAIRS_KEY,

@@ -139,7 +139,7 @@ public class ModConfigScreen {
         screenCategory.addEntry(configEntry);
         configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_STONE_WALLS, categoryKey);
         screenCategory.addEntry(configEntry);
-        BooleanListEntry enableChiseledPolishedCalciteBricksEntry = makeBoolEntry(true, entryBuilder,
+        BooleanListEntry enableChiseledPolishedCalciteBricksEntry = makeBoolEntry(false, entryBuilder,
                 ModConfig.ENABLE_CHISELED_POLISHED_CALCITE_BRICKS, categoryKey);
         screenCategory.addEntry(enableChiseledPolishedCalciteBricksEntry);
         configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_CRACKED_POLISHED_CALCITE_BRICKS, categoryKey);

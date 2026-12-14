@@ -162,7 +162,7 @@ public class ModConfig {
         Path newPath = configDir.resolve(newFileName);
 
         try {
-            AssortedDiscoveries.LOGGER.info("Migrating config entry: {} to {}", oldConfigName, AssortedDiscoveries.MOD_ID);
+            AssortedDiscoveries.LOGGER.info("Migrating config: {} to {}", oldConfigName, AssortedDiscoveries.MOD_ID);
             Files.move(oldPath, newPath, StandardCopyOption.REPLACE_EXISTING);
         } catch (IOException e) {
             throw new RuntimeException("The config could not renamed.", e);

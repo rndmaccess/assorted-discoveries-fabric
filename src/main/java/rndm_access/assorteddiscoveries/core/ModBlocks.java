@@ -410,7 +410,8 @@ public final class ModBlocks {
             BlockBehaviour.Properties.ofFullCopy(Blocks.POPPY).lightLevel((state) -> 8),
             new Item.Properties().compostable(ContextIntProviders.COMPOSTABLE_MEDIUM));
     public static final Block POTTED_SNAPDRAGON = registerPottedSnapdragon();
-    public static final Block POTTED_PURPLE_MUSHROOM = register(ModBlockIds.POTTED_PURPLE_MUSHROOM_KEY,
+    public static final Block POTTED_PURPLE_MUSHROOM = registerWithoutItemBlock(
+            ModBlockIds.POTTED_PURPLE_MUSHROOM_KEY,
             (props) -> new FlowerPotBlock(ModBlocks.PURPLE_MUSHROOM, props),
             BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_RED_MUSHROOM));
     public static final Block SHORT_ENDER_GRASS

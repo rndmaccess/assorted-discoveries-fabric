@@ -264,7 +264,7 @@ public final class ModBlockIds {
     public static final BlockItemId WEEPING_NETHERRACK_WALL_KEY = create("weeping_netherrack_wall");
     public static final BlockItemId SNAPDRAGON_KEY = create("snapdragon");
     public static final ResourceKey<Block> POTTED_SNAPDRAGON_KEY = createBlockId("potted_snapdragon");
-    public static final BlockItemId POTTED_PURPLE_MUSHROOM_KEY = create("potted_purple_mushroom");
+    public static final ResourceKey<Block> POTTED_PURPLE_MUSHROOM_KEY = createBlockId("potted_purple_mushroom");
     public static final BlockItemId SHORT_ENDER_GRASS_KEY = create("short_ender_grass");
     public static final BlockItemId CATTAIL_KEY = create("cattail");
     public static final BlockItemId CHOCOLATE_CAKE_KEY = create("chocolate_cake");

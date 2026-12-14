@@ -35,7 +35,7 @@ public record AnyInCategoryEnabledResourceCondition(String configKey) implements
         JsonConfig config = ModConfig.CONFIG_MANAGER.getConfig();
         ModConfigCategory category = config.getCategory(configKey);
         if (category == null) {
-            AssortedDiscoveries.LOGGER.error("{} is not a known config category!", this.configKey);
+            AssortedDiscoveries.LOGGER.error("Failed to load resource: {} is not a known config category!", this.configKey);
             return false; // Don't load the resource if we encounter an unknown config key!
         }
         List<JsonConfigEntry<?>> entries = category.getEntries();

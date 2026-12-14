@@ -8,7 +8,7 @@
   "fabric:load_conditions": [
     {
       "condition": "assorteddiscoveries:all_entries_enabled",
-      "value": "enable_quartz_brick_blocks"
+      "value": "enable_quartz_brick_variants"
     }
   ]
 }

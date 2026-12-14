@@ -371,8 +371,8 @@ public class ModConfig {
         modConfig.addGlobalComment("- Wiki & Documentation: https://rndmaccess.github.io/assorted-discoveries-wiki/");
         modConfig.addGlobalComment(line);
 
-        CONFIG_MANAGER.addAlias("enable_cracked_stone_brick_blocks", "enable_cracked_stone_brick_variants");
-        CONFIG_MANAGER.addAlias("enable_quartz_brick_blocks", "enable_quartz_brick_variants");
-        CONFIG_MANAGER.addAlias("enable_dripstone_blocks", "enable_dripstone_variants");
+        modConfig.addAlias("enable_cracked_stone_brick_blocks", "enable_cracked_stone_brick_variants");
+        modConfig.addAlias("enable_quartz_brick_blocks", "enable_quartz_brick_variants");
+        modConfig.addAlias("enable_dripstone_blocks", "enable_dripstone_variants");
     }
 }

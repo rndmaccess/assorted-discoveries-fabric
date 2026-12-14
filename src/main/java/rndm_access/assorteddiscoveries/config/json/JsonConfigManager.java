@@ -16,7 +16,6 @@ import java.util.*;
 public class JsonConfigManager {
     private final JsonConfig config;
     private boolean hasError;
-    private final Map<String, String> aliases = new HashMap<>();
 
     public JsonConfigManager(String name) {
         this.config = new JsonConfig(name);
@@ -33,17 +32,6 @@ public class JsonConfigManager {
                 entry.restoreLocalValue();
             }
         }
-    }
-
-    /**
-     * Registers an alias to migrate a legacy config entry name to its current name.
-     * If an alias for {@code oldEntry} already exists, it will be overwritten.
-     *
-     * @param oldEntry the legacy config key to migrate from
-     * @param newEntry the current config key to migrate to
-     */
-    public void addAlias(String oldEntry, String newEntry) {
-        aliases.put(oldEntry, newEntry);
     }
 
     public void applyServerSync(Map<String, Boolean> configMap) {
@@ -159,7 +147,7 @@ public class JsonConfigManager {
             for (Map.Entry<String, Boolean> loadedEntry : loadedEntries.entrySet()) {
                 String entryKey = loadedEntry.getKey();
                 Boolean value = loadedEntries.get(entryKey);
-                String aliasKey = aliases.get(entryKey);
+                String aliasKey = this.config.getAliases().get(entryKey);
 
                 // If this entry was renamed we remap the entry to the new key.
                 if (aliasKey != null) {

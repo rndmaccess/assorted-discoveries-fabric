@@ -45,7 +45,7 @@ public record AllEntriesEnabledResourceCondition(List<String> configKeys) implem
                     return false;
                 }
             } else {
-                AssortedDiscoveries.LOGGER.error("{} is not a known config entry or is not a boolean!", configKey);
+                AssortedDiscoveries.LOGGER.error("Failed to load resource: {} is not a valid boolean config entry!", configKey);
                 return false;
             }
         }

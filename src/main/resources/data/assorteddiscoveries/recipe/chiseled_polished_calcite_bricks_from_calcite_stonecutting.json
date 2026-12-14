@@ -8,10 +8,7 @@
   "fabric:load_conditions": [
     {
       "condition": "assorteddiscoveries:all_entries_enabled",
-      "value": [
-        "enable_calcite_bricks",
-        "enable_polished_calcite"
-      ]
+      "value": "enable_chiseled_polished_calcite_bricks"
     }
   ]
 }

@@ -16,10 +16,7 @@
   "fabric:load_conditions": [
     {
       "condition": "assorteddiscoveries:all_entries_enabled",
-      "value": [
-        "enable_calcite_bricks",
-        "enable_mossy_calcite_bricks"
-      ]
+      "value": "enable_mossy_polished_calcite_bricks"
     }
   ]
 }

@@ -172,13 +172,9 @@ public class JsonConfigManager {
             this.save(tempPath);
 
             if (Files.exists(baseConfigPath)) {
-                int i = 1;
-                Path backupPath = baseConfigPath.resolveSibling(configName + "-" + i + ".json5.bak");
-                while (Files.exists(backupPath)) {
-                    i++;
-                    backupPath = baseConfigPath.resolveSibling(configName + "-" + i + ".json5.bak");
-                }
-                // Replace existing is used here to prevent potential race conditions.
+                Path backupPath = baseConfigPath.resolveSibling(configName + ".json5.bak");
+
+                // Only keep one backup config file around.
                 Files.move(baseConfigPath, backupPath, StandardCopyOption.REPLACE_EXISTING);
             }
 

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:podzol",
+    "assorted-discoveries:podzol_slab",
+    {
+      "id": "#c:podzol",
+      "required": false
+    }
+  ]
+}

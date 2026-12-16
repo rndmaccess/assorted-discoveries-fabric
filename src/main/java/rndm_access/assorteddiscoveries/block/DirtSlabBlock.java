@@ -10,7 +10,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.BonemealSource;
 import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.state.BlockState;
-import rndm_access.assorteddiscoveries.core.CommonBlockTags;
+import rndm_access.assorteddiscoveries.core.ModBlockTags;
 import rndm_access.assorteddiscoveries.core.ModBlocks;
 
 public class DirtSlabBlock extends SoilSlabBlock implements BonemealableBlock {
@@ -48,9 +48,9 @@ public class DirtSlabBlock extends SoilSlabBlock implements BonemealableBlock {
                 BlockPos neighborPos = pose.relative(dir);
                 BlockState neighborState = world.getBlockState(neighborPos);
 
-                if (neighborState.is(CommonBlockTags.MYCELIUM)) {
+                if (neighborState.is(ModBlockTags.MYCELIUM_SPREAD_SOURCES)) {
                     return ModBlocks.MYCELIUM_SLAB;
-                } else if (neighborState.is(CommonBlockTags.PODZOL)) {
+                } else if (neighborState.is(ModBlockTags.PODZOL_SPREAD_SOURCES)) {
                     return ModBlocks.PODZOL_SLAB;
                 }
             }

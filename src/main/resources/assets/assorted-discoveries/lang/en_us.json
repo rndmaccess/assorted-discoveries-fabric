@@ -763,5 +763,25 @@
   "tag.worldgen.biome.assorted-discoveries.has_feature.patch_frostbite_berry_bush": "Has Frostbite Berry Bush Patch",
   "tag.worldgen.biome.assorted-discoveries.has_feature.patch_huge_purple_mushroom": "Has Huge Purple Mushroom Patch",
   "tag.worldgen.biome.assorted-discoveries.has_feature.patch_wild_green_onions": "Has Wild Green Onions Patch",
-  "tag.worldgen.biome.assorted-discoveries.has_feature.patch_witchs_cradle": "Has Witch's Cradle Patch"
+  "tag.worldgen.biome.assorted-discoveries.has_feature.patch_witchs_cradle": "Has Witch's Cradle Patch",
+
+  "jei.assorteddiscoveries.purple_mushroom.info": "Obtain by breaking the cap of a big purple mushroom, found in dark forests. These can be placed in flower pots! Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.purple_mushroom_block.info": "Obtain by mining the cap of a big purple mushroom with Silk Touch, found in dark forests. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.cindersnap_berries.info": "Obtain from cindersnap berry bushes, found in warped and crimson forests. Plant them to grow more bushes. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.frostbite_berries.info": "Obtain from frostbite berry bushes, found in warped and crimson forests. Plant them to grow more bushes. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.wild_green_onion.info": "Wild green onions are found in flower forests. Breaking them drops green onion seeds, which can be used to plant green onion crops. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.green_onion_seeds.info": "Obtain from wild green onions, found in flower forests. Plant them to grow green onion crops. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.green_onion.info": "Obtain from green onion crops (grown from green onion seeds). Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.bog_blossom.info": "Found in swamps. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.cattail.info": "Cattails are found along the banks of rivers. They can be placed in shallow water, next to water, or even in a flower pot. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.blueberries.info": "Obtain from blueberry bushes, found in forests. Plant them to grow more bushes. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.blood_kelp_seed_clusters.info": "Obtain from blood kelp plants, found in oceans. Plant them underwater to grow blood kelp stalks. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.blood_kelp.info": "Obtain blood kelp from blood kelp plants, found in oceans. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.dirt_path_slab.info": "Make dirt path slabs by using a shovel on any soil slab. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.spruce_cone.info": "Obtain by breaking spruce leaves; used in recipes like Forest's Bounty. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.nether_smoky_quartz_ore.info": "Found in the Nether. Mine it to obtain smoky quartz. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.smoky_quartz.info": "Obtain by mining Nether smoky quartz ore. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.snapdragon.info": "Found in outer end islands. These flowers give off ender particles like enderman and can be placed in a flower pot! Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.short_ender_grass.info": "Found in outer end islands. These plants give off ender particles like enderman! Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.witchs_cradle_branch.info": "Obtain from witch's cradles, found in swamps. Plant them to grow more cradles. Read more on the Assorted Discoveries Wiki (link in Mod Menu)."
 }

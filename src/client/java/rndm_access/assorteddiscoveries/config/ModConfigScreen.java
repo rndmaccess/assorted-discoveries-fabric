@@ -292,7 +292,9 @@ public class ModConfigScreen {
         screenCategory.addEntry(configEntry);
         configEntry = makeBoolEntry(true, entryBuilder, ModConfig.ENABLE_PUDDING, categoryKey);
         screenCategory.addEntry(configEntry);
-        configEntry = makeBoolEntry(true, entryBuilder, ModConfig.ENABLE_CARAMEL_APPLE, categoryKey);
+        BooleanListEntry enableCaramelConfigEntry = makeBoolEntry(true, entryBuilder, ModConfig.ENABLE_CARAMEL, categoryKey);
+        screenCategory.addEntry(enableCaramelConfigEntry);
+        configEntry = makeBoolEntry(false, entryBuilder, ModConfig.ENABLE_CARAMEL_APPLE, categoryKey, enableCaramelConfigEntry);
         screenCategory.addEntry(configEntry);
         configEntry = makeBoolEntry(entryBuilder, ModConfig.ENABLE_SWEET_BERRY_PIE, categoryKey);
         screenCategory.addEntry(configEntry);

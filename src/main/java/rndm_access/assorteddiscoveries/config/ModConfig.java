@@ -120,6 +120,7 @@ public class ModConfig {
     public static final BooleanJsonConfigEntry ENABLE_HOGLIN_STEW;
     public static final BooleanJsonConfigEntry ENABLE_FORESTS_BOUNTY;
     public static final BooleanJsonConfigEntry ENABLE_PUDDING;
+    public static final BooleanJsonConfigEntry ENABLE_CARAMEL;
     public static final BooleanJsonConfigEntry ENABLE_CARAMEL_APPLE;
     public static final BooleanJsonConfigEntry ENABLE_CINDERSNAP_BERRIES;
     public static final BooleanJsonConfigEntry ENABLE_FROSTBITE_BERRIES;
@@ -300,10 +301,11 @@ public class ModConfig {
                 "enable_pudding",
                 "Toggle pudding and berry pudding"
         ));
-        ENABLE_CARAMEL_APPLE = foodCategory.addEntry(new BooleanJsonConfigEntry(
-                "enable_caramel_apple",
+        ENABLE_CARAMEL = foodCategory.addEntry(new BooleanJsonConfigEntry(
+                "enable_caramel",
                 "Toggle caramel, caramel apples, and caramel blocks"
         ));
+        ENABLE_CARAMEL_APPLE = foodCategory.addEntry(new BooleanJsonConfigEntry("enable_caramel_apple"));
         ENABLE_SWEET_BERRY_PIE = foodCategory.addEntry(new BooleanJsonConfigEntry("enable_sweet_berry_pie"));
         ENABLE_SWEET_BERRY_JUICE = foodCategory.addEntry(new BooleanJsonConfigEntry("enable_sweet_berry_juice"));
         ENABLE_BLUEBERRIES = foodCategory.addEntry(new BooleanJsonConfigEntry(

@@ -647,7 +647,8 @@
   "config.entry.assorted-discoveries.foods.enable_hoglin_stew": "Enable Hoglin Stew",
   "config.entry.assorted-discoveries.foods.enable_forests_bounty": "Enable Forest's Bounty",
   "config.entry.assorted-discoveries.foods.enable_pudding": "Enable Pudding",
-  "config.entry.assorted-discoveries.foods.enable_caramel_apple": "Enable Caramel",
+  "config.entry.assorted-discoveries.foods.enable_caramel": "Enable Caramel",
+  "config.entry.assorted-discoveries.foods.enable_caramel_apple": "Enable Caramel Apple",
   "config.entry.assorted-discoveries.foods.enable_sweet_berry_pie": "Enable Sweet Berry Pie",
   "config.entry.assorted-discoveries.foods.enable_sweet_berry_juice": "Enable Sweet Berry Juice",
   "config.entry.assorted-discoveries.foods.enable_blueberries": "Enable Blueberries",
@@ -662,7 +663,7 @@
 
   "config.tooltip.assorted-discoveries.foods.enable_green_onions": "When off, noodle soup can be crafted without green onions",
   "config.tooltip.assorted-discoveries.foods.enable_pudding": "Toggle pudding and berry pudding",
-  "config.tooltip.assorted-discoveries.foods.enable_caramel_apple": "Toggle caramel, caramel apples, and caramel blocks",
+  "config.tooltip.assorted-discoveries.foods.enable_caramel": "Toggle caramel, caramel apples, and caramel blocks",
   "config.tooltip.assorted-discoveries.foods.enable_blueberries": "Toggle blueberries, pie, and juice",
   "config.tooltip.assorted-discoveries.foods.enable_cindersnap_berries": "Toggle cindersnap berries and related items",
   "config.tooltip.assorted-discoveries.foods.enable_frostbite_berries": "Toggle frostbite berries and related items",
@@ -673,6 +674,7 @@
   "config.requirement.assorted-discoveries.foods.enable_warped_forage_mix": "Disabled by Frostbite Berries",
   "config.requirement.assorted-discoveries.foods.enable_blueberry_pie": "Disabled by Blueberries",
   "config.requirement.assorted-discoveries.foods.enable_blueberry_juice": "Disabled by Blueberries",
+  "config.requirement.assorted-discoveries.foods.enable_caramel_apple": "Disabled by Caramel",
 
   "config.category.assorted-discoveries.plants": "Plants",
   "config.entry.assorted-discoveries.plants.enable_purple_mushrooms": "Enable Purple Mushrooms",

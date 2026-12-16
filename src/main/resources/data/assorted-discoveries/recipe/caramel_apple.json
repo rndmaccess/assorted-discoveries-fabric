@@ -17,7 +17,10 @@
   "fabric:load_conditions": [
     {
       "condition": "assorted-discoveries:all_entries_enabled",
-      "value": "enable_caramel_apple"
+      "value": [
+        "enable_caramel",
+        "enable_caramel_apple"
+      ]
     }
   ]
 }

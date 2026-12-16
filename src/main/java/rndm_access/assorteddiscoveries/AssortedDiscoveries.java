@@ -892,7 +892,8 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModItems.GREEN_ONION);
             }
 
-            if (ModConfig.ENABLE_CARAMEL_APPLE.getActiveValue()) {
+            boolean enableCaramel = ModConfig.ENABLE_CARAMEL.getActiveValue();
+            if (enableCaramel) {
                 entries.accept(ModItems.CARAMEL);
                 entries.accept(ModBlocks.CARAMEL_BLOCK.asItem());
             }
@@ -929,7 +930,7 @@ public class AssortedDiscoveries implements ModInitializer {
                 entries.accept(ModItems.FRIED_EGG);
             }
 
-            if (ModConfig.ENABLE_CARAMEL_APPLE.getActiveValue()) {
+            if (enableCaramel && ModConfig.ENABLE_CARAMEL_APPLE.getActiveValue()) {
                 entries.accept(ModItems.CARAMEL_APPLE);
             }
 

@@ -89,9 +89,9 @@ dependencies {
     compileOnly("dev.architectury:architectury-fabric:${project.architectury_version}")
 
     // Load the full JEI and REI mod for testing on Fabric (These are not used in the final build).
-    // localRuntime("mezz.jei:jei-${minecraft_version}-fabric:${project.jei_version}")
+    localRuntime("mezz.jei:jei-${minecraft_version}-fabric:${project.jei_version}")
     // localRuntime("me.shedaniel:RoughlyEnoughItems-fabric:${project.rei_version}")
-    localRuntime("maven.modrinth:pf-emi:${project.pf_emi_version}")
+    // localRuntime("maven.modrinth:pf-emi:${project.pf_emi_version}")
 }
 
 processResources {

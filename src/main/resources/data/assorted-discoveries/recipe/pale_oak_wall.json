@@ -3,7 +3,7 @@
   "category": "misc",
   "group": "wooden_walls",
   "key": {
-    "#": "#c:natural_pale_oak_logs"
+    "#": "#c:natural_logs/pale_oak"
   },
   "pattern": [
     "###",

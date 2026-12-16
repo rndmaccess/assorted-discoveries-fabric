@@ -3,7 +3,7 @@
   "category": "misc",
   "group": "wooden_walls",
   "key": {
-    "#": "#c:natural_birch_logs"
+    "#": "#c:natural_logs/birch"
   },
   "pattern": [
     "###",

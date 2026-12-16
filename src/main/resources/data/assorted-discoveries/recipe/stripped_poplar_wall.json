@@ -3,7 +3,7 @@
   "category": "misc",
   "group": "stripped_wooden_walls",
   "key": {
-    "#": "#c:stripped_poplar_logs"
+    "#": "#c:stripped_logs/poplar"
   },
   "pattern": [
     "###",

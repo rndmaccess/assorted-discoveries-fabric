@@ -79,7 +79,7 @@ dependencies {
     // Mod Menu
     implementation("com.terraformersmc:modmenu:${project.modmenu_version}")
 
-    // Compile against the JEI and REI API without adding them as runtime dependencies.
+    // Compile against the JEI, REI, and EMI APIs without adding them as runtime dependencies.
     compileOnly("mezz.jei:jei-${minecraft_version}-fabric-api:${project.jei_version}")
     compileOnly("me.shedaniel:RoughlyEnoughItems-api-fabric:${project.rei_version}")
     compileOnly("me.shedaniel:RoughlyEnoughItems-default-plugin-fabric:${project.rei_version}")
@@ -88,7 +88,7 @@ dependencies {
     // Required by REI to fix a crash
     compileOnly("dev.architectury:architectury-fabric:${project.architectury_version}")
 
-    // Load the full JEI and REI mod for testing on Fabric (These are not used in the final build).
+    // Load the full JEI, REI, or EMI mod for testing on Fabric (These are not used in the final build).
     localRuntime("mezz.jei:jei-${minecraft_version}-fabric:${project.jei_version}")
     // localRuntime("me.shedaniel:RoughlyEnoughItems-fabric:${project.rei_version}")
     // localRuntime("maven.modrinth:pf-emi:${project.pf_emi_version}")

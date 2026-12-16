@@ -43,7 +43,7 @@ public class FrostbiteBerryBushBlock extends NetherBerryBushBlock {
 
     @Override
     public boolean mayPlaceOn(BlockState floor, BlockGetter blockGetter, BlockPos pos) {
-        return floor.is(ModBlockTags.FROSTBITE_BERRY_BUSH_PLANTABLE_ON);
+        return floor.is(ModBlockTags.SUPPORTS_FROSTBITE_BERRY_BUSH);
     }
 
     @Override

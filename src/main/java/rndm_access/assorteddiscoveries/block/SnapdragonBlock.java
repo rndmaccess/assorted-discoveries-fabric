@@ -20,7 +20,7 @@ public class SnapdragonBlock extends FlowerBlock {
 
     @Override
     protected boolean mayPlaceOn(BlockState floor, BlockGetter blockGetter, BlockPos pos) {
-        return floor.is(ModBlockTags.SNAPDRAGON_PLANTABLE_ON);
+        return floor.is(ModBlockTags.SUPPORTS_SNAPDRAGON);
     }
 
     @Override

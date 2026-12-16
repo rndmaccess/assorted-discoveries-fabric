@@ -27,6 +27,12 @@
     ],
     "jei_mod_plugin": [
       "rndm_access.assorteddiscoveries.compat.ModJeiPlugin"
+    ],
+    "rei_client": [
+      "rndm_access.assorteddiscoveries.compat.ModReiPlugin"
+    ],
+    "emi": [
+      "rndm_access.assorteddiscoveries.compat.ModEmiPlugin"
     ]
   },
   "mixins": [

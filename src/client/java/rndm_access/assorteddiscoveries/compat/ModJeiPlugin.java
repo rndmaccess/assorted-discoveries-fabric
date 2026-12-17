@@ -41,6 +41,9 @@ public class ModJeiPlugin implements IModPlugin {
         addJeiRecipeInfo(registration, ModBlocks.SNAPDRAGON, "snapdragon");
         addJeiRecipeInfo(registration, ModBlocks.SHORT_ENDER_GRASS, "short_ender_grass");
         addJeiRecipeInfo(registration, ModItems.WITCHS_CRADLE_BRANCH, "witchs_cradle_branch");
+        addJeiRecipeInfo(registration, ModBlocks.GRASS_SLAB, "grass_slab");
+        addJeiRecipeInfo(registration, ModBlocks.PODZOL_SLAB, "podzol_slab");
+        addJeiRecipeInfo(registration, ModBlocks.MYCELIUM_SLAB, "mycelium_slab");
     }
 
     private static void addJeiRecipeInfo(IRecipeRegistration registration, ItemLike item, String key) {

@@ -35,6 +35,9 @@ public class ModEmiPlugin implements EmiPlugin {
         addEmiRecipeInfo(registry, ModBlocks.SNAPDRAGON, "snapdragon");
         addEmiRecipeInfo(registry, ModBlocks.SHORT_ENDER_GRASS, "short_ender_grass");
         addEmiRecipeInfo(registry, ModItems.WITCHS_CRADLE_BRANCH, "witchs_cradle_branch");
+        addEmiRecipeInfo(registry, ModBlocks.GRASS_SLAB, "grass_slab");
+        addEmiRecipeInfo(registry, ModBlocks.PODZOL_SLAB, "podzol_slab");
+        addEmiRecipeInfo(registry, ModBlocks.MYCELIUM_SLAB, "mycelium_slab");
     }
 
     private static void addEmiRecipeInfo(EmiRegistry registry, ItemLike item, String key) {

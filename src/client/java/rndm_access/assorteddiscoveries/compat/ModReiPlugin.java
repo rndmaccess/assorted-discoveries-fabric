@@ -33,6 +33,9 @@ public class ModReiPlugin implements REIClientPlugin {
         addReiRecipeInfo(registry, ModBlocks.SNAPDRAGON, "snapdragon");
         addReiRecipeInfo(registry, ModBlocks.SHORT_ENDER_GRASS, "short_ender_grass");
         addReiRecipeInfo(registry, ModItems.WITCHS_CRADLE_BRANCH, "witchs_cradle_branch");
+        addReiRecipeInfo(registry, ModBlocks.GRASS_SLAB, "grass_slab");
+        addReiRecipeInfo(registry, ModBlocks.PODZOL_SLAB, "podzol_slab");
+        addReiRecipeInfo(registry, ModBlocks.MYCELIUM_SLAB, "mycelium_slab");
     }
 
     private static void addReiRecipeInfo(DisplayRegistry registry, ItemLike item, String key) {

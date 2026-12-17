@@ -45,7 +45,7 @@ public class CindersnapBerryBushBlock extends NetherBerryBushBlock {
 
     @Override
     public boolean mayPlaceOn(BlockState floor, BlockGetter blockGetter, BlockPos pos) {
-        return floor.is(ModBlockTags.CINDERSNAP_BERRY_BUSH_PLANTABLE_ON);
+        return floor.is(ModBlockTags.SUPPORTS_CINDERSNAP_BERRY_BUSH);
     }
 
     @Override

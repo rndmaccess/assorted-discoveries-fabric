@@ -23,7 +23,7 @@ public class ShortEnderGrassBlock extends VegetationBlock {
 
     @Override
     public boolean mayPlaceOn(BlockState floor, BlockGetter blockGetter, BlockPos pos) {
-        return floor.is(ModBlockTags.ENDER_GRASS_PLANTABLE_ON);
+        return floor.is(ModBlockTags.SUPPORTS_ENDER_GRASS);
     }
 
     @Override

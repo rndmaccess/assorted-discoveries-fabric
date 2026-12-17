@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:mycelium",
+    "assorteddiscoveries:mycelium_slab",
+    {
+      "id": "#c:mycelium",
+      "required": false
+    }
+  ]
+}

@@ -26,7 +26,7 @@
       "rndm_access.assorteddiscoveries.config.ModMenuIntegration"
     ],
     "jei_mod_plugin": [
-      "rndm_access.assorteddiscoveries.jei_compat.ModJeiPlugin"
+      "rndm_access.assorteddiscoveries.compat.ModJeiPlugin"
     ]
   },
   "mixins": [

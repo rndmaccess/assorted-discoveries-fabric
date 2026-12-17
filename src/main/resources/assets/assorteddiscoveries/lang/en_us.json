@@ -796,5 +796,8 @@
   "jei.assorteddiscoveries.smoky_quartz.info": "Obtain by mining Nether smoky quartz ore. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
   "jei.assorteddiscoveries.snapdragon.info": "Found in outer end islands. These flowers give off ender particles like enderman and can be placed in a flower pot! Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
   "jei.assorteddiscoveries.short_ender_grass.info": "Found in outer end islands. These plants give off ender particles like enderman! Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
-  "jei.assorteddiscoveries.witchs_cradle_branch.info": "Obtain from witch's cradles, found in swamps. Plant them to grow more cradles. Read more on the Assorted Discoveries Wiki (link in Mod Menu)."
+  "jei.assorteddiscoveries.witchs_cradle_branch.info": "Obtain from witch's cradles, found in swamps. Plant them to grow more cradles. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.grass_slab.info": "Obtain either from crafting or from bone mealing a dirt slab not bordering podzol or mycelium. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.mycelium_slab.info": "Obtain either from crafting or from bone mealing a dirt slab bordering a mycelium slab or block. Read more on the Assorted Discoveries Wiki (link in Mod Menu).",
+  "jei.assorteddiscoveries.podzol_slab.info": "Obtain either from crafting or from bone mealing a dirt slab bordering a podzol slab or block. Read more on the Assorted Discoveries Wiki (link in Mod Menu)."
 }

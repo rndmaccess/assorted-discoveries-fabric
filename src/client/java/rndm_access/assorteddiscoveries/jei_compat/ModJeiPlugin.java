@@ -116,5 +116,20 @@ public class ModJeiPlugin implements IModPlugin {
                 VanillaTypes.ITEM_STACK,
                 Component.translatable("jei." + AssortedDiscoveries.MOD_ID + ".witchs_cradle_branch.info")
         );
+        registration.addIngredientInfo(
+                new ItemStack(ModBlocks.GRASS_SLAB),
+                VanillaTypes.ITEM_STACK,
+                Component.translatable("jei." + AssortedDiscoveries.MOD_ID + ".grass_slab.info")
+        );
+        registration.addIngredientInfo(
+                new ItemStack(ModBlocks.PODZOL_SLAB),
+                VanillaTypes.ITEM_STACK,
+                Component.translatable("jei." + AssortedDiscoveries.MOD_ID + ".podzol_slab.info")
+        );
+        registration.addIngredientInfo(
+                new ItemStack(ModBlocks.MYCELIUM_SLAB),
+                VanillaTypes.ITEM_STACK,
+                Component.translatable("jei." + AssortedDiscoveries.MOD_ID + ".mycelium_slab.info")
+        );
     }
 }

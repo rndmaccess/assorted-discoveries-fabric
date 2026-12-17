@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "#c:netherracks",
-    "#minecraft:nylium"
+    "#minecraft:nylium",
+    "#minecraft:soul_fire_base_blocks",
+    "#assorted-discoveries:nether_planter_boxes"
   ]
 }

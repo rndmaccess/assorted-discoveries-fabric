@@ -25,7 +25,6 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.GenerationStep;
-import net.minecraft.world.level.pathfinder.PathType;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
@@ -68,7 +67,8 @@ public class AssortedDiscoveries implements ModInitializer {
 
         // General Registries
         ModParticleTypes.register();
-        ModBlocks.register();
+        ModBlocks.registerBlocks();
+        ModBlocks.registerPathTypes();
         ModItems.register();
         AssortedDiscoveries.registerDispenserBehaviorTypes();
         AssortedDiscoveries.modifyCreativeTabs();
@@ -82,11 +82,6 @@ public class AssortedDiscoveries implements ModInitializer {
         // World Generation Registries
         ModFeatureTypes.register();
         AssortedDiscoveries.addFeaturesToBiomes();
-
-        // Prevent entities from pathfinding through bushes!
-        LandPathTypeRegistry.register(ModBlocks.CINDERSNAP_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
-        LandPathTypeRegistry.register(ModBlocks.FROSTBITE_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
-        LandPathTypeRegistry.register(ModBlocks.WITCHS_CRADLE, PathType.DAMAGING, PathType.DAMAGING);
     }
 
     public static Identifier makeModId(String path) {

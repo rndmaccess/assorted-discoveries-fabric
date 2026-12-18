@@ -1,5 +1,6 @@
 package rndm_access.assorteddiscoveries.core;
 
+import net.fabricmc.fabric.api.registry.LandPathTypeRegistry;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
 import net.minecraft.core.particles.ParticleOptions;
@@ -21,6 +22,7 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
+import net.minecraft.world.level.pathfinder.PathType;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import rndm_access.assorteddiscoveries.AssortedDiscoveries;
 import rndm_access.assorteddiscoveries.block.*;
@@ -778,7 +780,7 @@ public final class ModBlocks {
         return register(id, factory, properties, new Item.Properties());
     }
 
-    public static Block register(final BlockItemId id, final Function<BlockBehaviour.Properties, Block> factory, final BlockBehaviour.Properties properties, Item.Properties itemProperties) {
+    private static Block register(final BlockItemId id, final Function<BlockBehaviour.Properties, Block> factory, final BlockBehaviour.Properties properties, Item.Properties itemProperties) {
         // Must register the block before the block item to prevent bugs.
         Block block = Registry.register(BuiltInRegistries.BLOCK, id.block(),
                 factory.apply(properties.setId(id.block())));
@@ -1036,7 +1038,17 @@ public final class ModBlocks {
      * Called during mod initialization to make sure that every block
      * is registered and available later during gameplay.
      */
-    public static void register() {
+    public static void registerBlocks() {
         AssortedDiscoveries.LOGGER.info("Registered blocks");
+    }
+
+    /**
+     * Called directly after registerBlocks to ensure that all entities avoid pathfinding through bushes.
+     */
+    public static void registerPathTypes() {
+        LandPathTypeRegistry.register(CINDERSNAP_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
+        LandPathTypeRegistry.register(FROSTBITE_BERRY_BUSH, PathType.DAMAGING, PathType.DAMAGING);
+        LandPathTypeRegistry.register(WITCHS_CRADLE, PathType.DAMAGING, PathType.DAMAGING);
+        AssortedDiscoveries.LOGGER.info("Registered path types");
     }
 }

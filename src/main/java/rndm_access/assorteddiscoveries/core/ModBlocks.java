@@ -1051,4 +1051,20 @@ public final class ModBlocks {
         LandPathTypeRegistry.register(WITCHS_CRADLE, PathType.DAMAGING, PathType.DAMAGING);
         AssortedDiscoveries.LOGGER.info("Registered path types");
     }
+
+    public static void registerStrippableWoodenWalls() {
+        UnstrippedWoodenWallBlock.registerStrippableWall(OAK_WALL, STRIPPED_OAK_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(SPRUCE_WALL, STRIPPED_SPRUCE_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(BIRCH_WALL, STRIPPED_BIRCH_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(JUNGLE_WALL, STRIPPED_JUNGLE_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(ACACIA_WALL, STRIPPED_ACACIA_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(DARK_OAK_WALL, STRIPPED_DARK_OAK_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(MANGROVE_WALL, STRIPPED_MANGROVE_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(CRIMSON_WALL, STRIPPED_CRIMSON_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(WARPED_WALL, STRIPPED_WARPED_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(CHERRY_WALL, STRIPPED_CHERRY_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(BAMBOO_WALL, STRIPPED_BAMBOO_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(PALE_OAK_WALL, STRIPPED_PALE_OAK_WALL);
+        UnstrippedWoodenWallBlock.registerStrippableWall(POPLAR_WALL, STRIPPED_POPLAR_WALL);
+    }
 }

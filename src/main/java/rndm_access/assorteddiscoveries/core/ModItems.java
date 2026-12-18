@@ -1,5 +1,6 @@
 package rndm_access.assorteddiscoveries.core;
 
+import net.fabricmc.fabric.api.registry.VillagerInteractionRegistries;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -145,7 +146,11 @@ public final class ModItems {
     /**
      * Called during mod initialization to register every item.
      */
-    public static void register() {
+    public static void registerItems() {
         AssortedDiscoveries.LOGGER.info("Registered Items");
+    }
+
+    public static void registerVillagerInteractions() {
+        VillagerInteractionRegistries.registerCompostable(GREEN_ONION);
     }
 }

@@ -36,7 +36,6 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 import org.jetbrains.annotations.NotNull;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import rndm_access.assorteddiscoveries.block.UnstrippedWoodenWallBlock;
 import rndm_access.assorteddiscoveries.config.BooleanEntriesS2CPayload;
 import rndm_access.assorteddiscoveries.config.ConfigSyncManager;
 import rndm_access.assorteddiscoveries.config.ModConfig;
@@ -69,14 +68,14 @@ public class AssortedDiscoveries implements ModInitializer {
         ModParticleTypes.register();
         ModBlocks.registerBlocks();
         ModBlocks.registerPathTypes();
-        ModItems.register();
+        ModBlocks.registerStrippableWoodenWalls();
+        ModItems.registerItems();
+        ModItems.registerVillagerInteractions();
         AssortedDiscoveries.registerDispenserBehaviorTypes();
         AssortedDiscoveries.modifyCreativeTabs();
         ModBlockEntityTypes.register();
         ModSoundEvents.register();
         AssortedDiscoveries.modifyLootTables();
-        AssortedDiscoveries.registerVillagerInteractions();
-        AssortedDiscoveries.registerStrippableWoodenWalls();
         ModAliases.register();
 
         // World Generation Registries
@@ -96,22 +95,6 @@ public class AssortedDiscoveries implements ModInitializer {
         );
     }
 
-    private static void registerStrippableWoodenWalls() {
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.OAK_WALL, ModBlocks.STRIPPED_OAK_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.SPRUCE_WALL, ModBlocks.STRIPPED_SPRUCE_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.BIRCH_WALL, ModBlocks.STRIPPED_BIRCH_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.JUNGLE_WALL, ModBlocks.STRIPPED_JUNGLE_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.ACACIA_WALL, ModBlocks.STRIPPED_ACACIA_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.DARK_OAK_WALL, ModBlocks.STRIPPED_DARK_OAK_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.MANGROVE_WALL, ModBlocks.STRIPPED_MANGROVE_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.CRIMSON_WALL, ModBlocks.STRIPPED_CRIMSON_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.WARPED_WALL, ModBlocks.STRIPPED_WARPED_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.CHERRY_WALL, ModBlocks.STRIPPED_CHERRY_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.BAMBOO_WALL, ModBlocks.STRIPPED_BAMBOO_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.PALE_OAK_WALL, ModBlocks.STRIPPED_PALE_OAK_WALL);
-        UnstrippedWoodenWallBlock.registerStrippableWall(ModBlocks.POPLAR_WALL, ModBlocks.STRIPPED_POPLAR_WALL);
-    }
-
     private static void registerConfigEvents() {
         PayloadTypeRegistry.clientboundPlay().register(BooleanEntriesS2CPayload.ID, BooleanEntriesS2CPayload.CODEC);
 
@@ -127,10 +110,6 @@ public class AssortedDiscoveries implements ModInitializer {
             ServerPlayNetworking.send(player, payload);
             LOGGER.info("Sent config data to {}!", playerName);
         }
-    }
-
-    private static void registerVillagerInteractions() {
-        VillagerInteractionRegistries.registerCompostable(ModItems.GREEN_ONION);
     }
 
     private static void addFeaturesToBiomes() {

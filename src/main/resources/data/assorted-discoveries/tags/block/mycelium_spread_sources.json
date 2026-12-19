@@ -2,10 +2,6 @@
   "replace": false,
   "values": [
     "minecraft:mycelium",
-    "assorted-discoveries:mycelium_slab",
-    {
-      "id": "#c:mycelium",
-      "required": false
-    }
+    "assorted-discoveries:mycelium_slab"
   ]
 }
